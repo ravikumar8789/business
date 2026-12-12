@@ -32,9 +32,9 @@ const signatures = [
 const gallery = [
   { id: P.neon, alt: "Dimly lit bar with warm lights", cls: "wide" },
   { id: P.burgerStack, alt: "Tall stacked burger" },
-  { id: P.noodles, alt: "Bowl of noodles" },
+  { id: P.noodles, alt: "Crispy fried chicken" },
   { id: P.burgerDark, alt: "Burger on a dark table" },
-  { id: P.interior, alt: "Restaurant tables at night", cls: "wide" },
+  { id: P.interior, alt: "Cafe tables under hanging lights", cls: "wide" },
 ];
 
 const reviews = [

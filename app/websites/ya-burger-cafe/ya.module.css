@@ -249,8 +249,8 @@
   display: grid;
   place-items: center;
   text-align: center;
-  width: 104px;
-  height: 104px;
+  width: 118px;
+  height: 118px;
   background: var(--cyan);
   color: #071a1e;
   font-weight: 700;

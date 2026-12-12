@@ -18,8 +18,8 @@ const floors = [
     name: "The functional zone",
     text: "A separate space of about 500 sq ft for CrossFit, kettlebells and the yoga hall.",
     points: ["CrossFit and kettlebell circuits", "Yoga hall", "Kickboxing and Zumba classes"],
-    id: P.kettlebell,
-    alt: "Kettlebell training",
+    id: P.zumba,
+    alt: "Group training in a gym hall",
   },
   {
     tab: "Terrace",

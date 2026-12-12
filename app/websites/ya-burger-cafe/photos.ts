@@ -9,10 +9,10 @@ export const P = {
   burgerFries: "1571091718767-18b5b1457add",
   burgerDark: "1586190848861-99aa4a171e90",
   burgerStack: "1553979459-d2229ba7433b",
-  fishChips: "1579208575657-c595a05383b7",
+  fishChips: "1580217593608-61931cefc821",
   pasta: "1621996346565-e3dbc646d9a9",
   platter: "1544025162-d76694265947",
   noodles: "1569058242253-92a9c755a0ec",
   neon: "1514933651103-005eec06c04b",
-  interior: "1559339352-11d035aa65de",
+  interior: "1555396273-367ea4eb4db5",
 };
