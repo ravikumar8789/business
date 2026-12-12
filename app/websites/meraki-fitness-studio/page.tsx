@@ -61,11 +61,10 @@ const days = [
 ];
 
 const gallery = [
-  { id: P.floor, alt: "Gym floor with machines and racks", wide: true },
-  { id: P.dumbbells, alt: "Dumbbells on a rack" },
-  { id: P.rope, alt: "Man training with battle ropes" },
-  { id: P.kettle, alt: "Kettlebells lined up on the floor" },
-  { id: P.woman, alt: "Woman doing a workout", wide: true },
+  { id: P.treadmills, alt: "Cardio floor with treadmills", wide: true },
+  { id: P.barbell, alt: "Lifter ready at a barbell in a dark gym" },
+  { id: P.squat, alt: "Woman doing a barbell squat" },
+  { id: P.dumbbellMan, alt: "Man training with a dumbbell", wide: true },
 ];
 
 const reviews = [

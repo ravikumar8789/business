@@ -74,12 +74,12 @@ const menu = [
 ];
 
 const gallery = [
-  { id: P.night, label: "Evening glow", tall: true },
-  { id: P.coldCoffee, label: "Cold coffee" },
+  { id: P.night, label: "Window seats", cls: "tall" },
+  { id: P.coldCoffee, label: "Coffee breaks" },
   { id: P.cosy, label: "Cosy corners" },
-  { id: P.dessert, label: "Desserts", tall: true },
-  { id: P.latte, label: "Hot coffee" },
-  { id: P.lights, label: "Fairy lights" },
+  { id: P.latte, label: "Latte art" },
+  { id: P.dessert, label: "Desserts", cls: "tall" },
+  { id: P.lights, label: "Coffee bar", cls: "wideLg" },
 ];
 
 const reviews = [
@@ -192,7 +192,7 @@ export default function Celestial() {
         <h2>Made for photos</h2>
         <div className={s.gallery}>
           {gallery.map((g) => (
-            <figure key={g.id} className={g.tall ? s.tall : undefined}>
+            <figure key={g.id} className={g.cls ? s[g.cls] : undefined}>
               <Img id={g.id} alt={g.label} sizes="(max-width: 700px) 50vw, 33vw" />
               <figcaption>{g.label}</figcaption>
             </figure>
