@@ -26,7 +26,7 @@ function Img({ id, alt, sizes, className, eager }: { id: string; alt: string; si
 const favourites = [
   { name: "Pan fried momo", price: "₹150", id: P.momo2, tag: "Most loved" },
   { name: "Schezwan noodles", price: "₹190", id: P.noodles, tag: "Spicy" },
-  { name: "Mango milkshake", price: "₹120", id: P.shake, tag: "Thick and cold" },
+  { name: "Thick milkshakes", price: "₹120", id: P.shake, tag: "Cold and creamy" },
   { name: "Mojito", price: "₹110", id: P.mojito, tag: "Mocktail" },
   { name: "Cheese chicken pasta", price: "₹200", id: P.pasta, tag: "Filling" },
 ];

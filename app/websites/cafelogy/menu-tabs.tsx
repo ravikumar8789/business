@@ -19,7 +19,8 @@ const menu: Record<string, Item[]> = {
     { name: "Cheese chicken sandwich", text: "Toasted, loaded with cheese", price: "₹130" },
   ],
   Drinks: [
-    { name: "Mango milkshake", text: "Thick and cold", price: "₹120", id: P.shake },
+    { name: "Mango milkshake", text: "Thick and cold", price: "₹120" },
+    { name: "Strawberry milkshake", text: "Fresh and creamy", price: "₹130", id: P.shake },
     { name: "Mojito", text: "Mint and lime mocktail", price: "₹110", id: P.mojito },
     { name: "Cold coffee", text: "A cafe classic", price: "₹110", id: P.frappe },
     { name: "Lemongrass tea", text: "Light and fresh", price: "₹60" },
