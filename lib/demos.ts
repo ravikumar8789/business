@@ -38,7 +38,8 @@ export const demos: Demo[] = [
     slug: "double-dakers-lane",
     category: "cafe",
     name: "Double Daker's Lane",
-    summary: "Menu, photos, timings and a link to order online.",
+    summary: "Bold, playful burger cafe site with a build-your-combo picker and online ordering.",
+    custom: true,
   },
 ];
 
