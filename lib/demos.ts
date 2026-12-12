@@ -31,7 +31,8 @@ export const demos: Demo[] = [
     slug: "cafelogy",
     category: "cafe",
     name: "Cafelogy",
-    summary: "Menu with prices, photos, reviews and WhatsApp ordering.",
+    summary: "Leafy, cosy cafe site with a tabbed menu, food photos and WhatsApp ordering.",
+    custom: true,
   },
   {
     slug: "double-dakers-lane",
