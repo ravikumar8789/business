@@ -8,6 +8,8 @@ export type Demo = {
   category: Category;
   name: string;
   summary: string;
+  /** True when the demo has its own page under app/websites/<slug> instead of saved HTML. */
+  custom?: boolean;
 };
 
 export const demos: Demo[] = [
@@ -15,7 +17,8 @@ export const demos: Demo[] = [
     slug: "roys-core-fit",
     category: "gym",
     name: "Roy's Core Fit",
-    summary: "Membership plans, free trial offer, reviews and timings.",
+    summary: "Bold photo-led gym site with plans, free trial and reviews.",
+    custom: true,
   },
   {
     slug: "pushpa-fitness-centre",
