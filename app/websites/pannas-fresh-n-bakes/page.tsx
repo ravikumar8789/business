@@ -151,7 +151,7 @@ export default function Pannas() {
         <div className={s.gallery}>
           <Img id={P.counter} alt="Bakery counter with cakes" sizes="(max-width: 700px) 100vw, 66vw" />
           <Img id={P.cupcakes} alt="Cupcakes with cream" sizes="(max-width: 700px) 50vw, 33vw" />
-          <Img id={P.pastries} alt="Tray of pastries" sizes="(max-width: 700px) 50vw, 33vw" />
+          <Img id={P.pastries} alt="Row of sprinkle cupcakes" sizes="(max-width: 700px) 50vw, 33vw" />
           <Img id={P.mango} alt="Strawberry pudding cups" sizes="(max-width: 700px) 100vw, 33vw" />
         </div>
         <p className={s.note}>Stock photos for this demo. Panna&apos;s own photos go here.</p>
