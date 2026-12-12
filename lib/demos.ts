@@ -55,6 +55,20 @@ export const demos: Demo[] = [
     summary: "Starry night-sky cafe site with a time-of-day picker, signatures and full menu.",
     custom: true,
   },
+  {
+    slug: "transformation-and-strength",
+    category: "gym",
+    name: "Transformation & Strength",
+    summary: "Bold Behala gym site with a floor-by-floor explorer, classes, plans and a free trial.",
+    custom: true,
+  },
+  {
+    slug: "ya-burger-cafe",
+    category: "cafe",
+    name: "Ya Burger Cafe",
+    summary: "Neon late-night burger cafe site with a live open-now badge, menu tabs and platter deals.",
+    custom: true,
+  },
 ];
 
 export function findDemo(slug: string) {
