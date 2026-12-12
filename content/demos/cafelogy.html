@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cafelogy demo site</title>
+<meta name="claude:search" content="A one-page demo website for a local business, with a menu or membership plans, photos, review highlights, timings and contact buttons. Bold colour bands, an illustrated hero and placeholder photos. Also called a landing page or small business site mock-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#16251d;--band:#1f4d3a;--bandink:#ffffff;--soft:#eef6f0;--ac:#ff8a3d;--acink:#1a1a1a;--line:#d4e3d9;--hi:#1f4d3a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:'Baloo 2',Impact,sans-serif;font-weight:700;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(40px,7vw,64px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:19px;margin:0 0 4px}
+p{margin:0 0 1em;max-width:62ch}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1160px;margin:0 auto}
+.demo{background:var(--ac);color:var(--acink);text-align:center;font-size:14px;font-weight:600;padding:8px 16px;position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;background:var(--band);color:var(--bandink);position:sticky;top:37px;z-index:4}
+.nav .brand{font-size:22px;margin:0}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap}.nav nav a{text-decoration:none;font-weight:600;padding:10px 0}
+.hero{background:var(--band);color:var(--bandink);padding-top:clamp(20px,3vw,40px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.kicker{font-weight:600;opacity:.85;margin-bottom:6px}
+.lead{font-size:18px;opacity:.92}
+.rating{display:inline-flex;gap:8px;align-items:baseline;background:rgba(255,255,255,.12);border-radius:999px;padding:6px 14px;margin-bottom:22px}
+.rating b{font-size:22px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor}
+.btn.pri{background:var(--ac);color:var(--acink);border-color:var(--ac)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.art svg{width:100%;height:auto;border-radius:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:16px 0 0}
+.chips li{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.menu{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.item{display:flex;justify-content:space-between;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.item p{margin:0;opacity:.75;font-size:15px}.price{font-weight:800;color:var(--ink);white-space:nowrap}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.plan{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px}
+.plan.hot{border:2px solid var(--ac)}
+.plan .amt{font-size:34px;font-weight:800;margin:6px 0 10px;color:var(--hi)}
+.plan ul{margin:0;padding-left:18px}
+.note{font-size:14px;opacity:.7;margin-top:14px}
+.offer{background:var(--ac);color:var(--acink)}
+.offer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.offer p{margin:0;font-size:18px}
+.offer .btn{background:var(--acink);color:var(--ac);border-color:var(--acink)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.tile{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--soft)}
+.tile span{display:block;padding:8px 12px;font-size:14px;font-weight:600}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.rev{border-left:4px solid var(--ac);padding:4px 0 4px 16px}
+.rev p{margin:0;opacity:.85}
+.big{font-size:clamp(44px,7vw,72px);font-weight:800;color:var(--hi);line-height:1}
+.visit{background:var(--band);color:var(--bandink)}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.18)}.hours td+td{text-align:right;font-weight:600}
+.map{border:2px dashed currentColor;border-radius:18px;min-height:180px;display:grid;place-items:center;text-align:center;padding:20px;opacity:.8}
+footer{font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+.trainers{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-top:24px}
+.trainer{background:var(--bg);border:1px dashed var(--line);border-radius:16px;padding:18px;text-align:center}
+.trainer .face{width:64px;height:64px;border-radius:50%;background:var(--line);margin:0 auto 10px}
+@media(max-width:760px){.hero .wrap,.about .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}.nav nav{gap:12px;font-size:15px}.art{order:-1}}
+</style></head><body>
+<div class="demo">Demo by Ravi Kumar · sample content · not the official Cafelogy website</div>
+<header class="nav"><span class="brand">Cafelogy</span><nav><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav></header>
+<section class="hero band"><div class="wrap"><div><p class="kicker">Sarsuna, Kolkata</p><h1>Cafelogy</h1><p class="lead">A friendly neighbourhood cafe near Sarsuna College, for momos, milkshakes and long talks with friends.</p>
+<div class="rating"><b>4.4</b><span>rating from 1,280 reviews</span></div>
+<div class="btns"><a class="btn pri" href="#visit">Call now</a><a class="btn" href="#visit">WhatsApp</a><a class="btn" href="#offer">Order on WhatsApp</a></div></div><div class="art"><svg viewBox="0 0 480 400" role="img" aria-label="Illustration of a cafe table with coffee, momos and a plant">
+<circle cx="250" cy="200" r="170" fill="#d9ecdf"/>
+<path d="M20 40 Q240 120 460 40" fill="none" stroke="#2c5a45" stroke-width="2"/>
+<g fill="#ff9a4d"><circle cx="70" cy="62" r="7"/><circle cx="130" cy="80" r="7"/><circle cx="190" cy="90" r="7"/><circle cx="250" cy="92" r="7"/><circle cx="310" cy="88" r="7"/><circle cx="370" cy="76" r="7"/><circle cx="425" cy="58" r="7"/></g>
+<rect x="0" y="318" width="480" height="82" fill="#8a5a3b"/><rect x="0" y="318" width="480" height="10" fill="#a8734f"/>
+<ellipse cx="240" cy="388" rx="230" ry="10" fill="#6d452c"/>
+<g><path d="M360 318 L372 240 H436 L448 318 Z" fill="#c8643b"/><path d="M404 240 H436 L448 318 H414 Z" fill="#a84e2c"/><rect x="366" y="232" width="76" height="14" rx="4" fill="#d9774c"/>
+<ellipse cx="380" cy="190" rx="16" ry="44" transform="rotate(-28 380 190)" fill="#3f8a5c"/><ellipse cx="428" cy="186" rx="16" ry="46" transform="rotate(26 428 186)" fill="#2f6e48"/><ellipse cx="404" cy="170" rx="15" ry="54" fill="#4fa26e"/><path d="M404 120 V232" stroke="#2c5a45" stroke-width="3"/></g>
+<ellipse cx="200" cy="318" rx="88" ry="14" fill="#6d452c" opacity=".45"/>
+<ellipse cx="196" cy="312" rx="82" ry="16" fill="#f4f1ea"/><ellipse cx="196" cy="308" rx="62" ry="10" fill="#e3ddd1"/>
+<path d="M146 210 H246 L236 300 Q196 316 156 300 Z" fill="#ffffff"/><path d="M206 210 H246 L236 300 Q222 306 206 308 Z" fill="#e8e4dc"/>
+<ellipse cx="196" cy="210" rx="50" ry="10" fill="#6b3d22"/><ellipse cx="196" cy="208" rx="40" ry="6" fill="#8a5233"/>
+<path d="M246 228 q34 4 26 36 q-6 22 -32 22" fill="none" stroke="#ffffff" stroke-width="12"/>
+<path d="M176 190 q-14 -20 0 -40 q14 -20 0 -40 M206 186 q-12 -18 0 -36 q12 -18 0 -34" fill="none" stroke="#2c5a45" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+<ellipse cx="88" cy="320" rx="70" ry="12" fill="#f4f1ea"/>
+<g fill="#fbf3e2" stroke="#d6c7a8" stroke-width="2"><path d="M40 316 q8 -34 26 -34 q18 0 26 34 Z"/><path d="M70 316 q8 -38 28 -38 q20 0 28 38 Z"/><path d="M100 316 q6 -28 22 -28 q16 0 22 28 Z"/></g>
+</svg></div></div></section>
+<section class="about band"><div class="wrap"><h2>Good food, polite staff, easy on the pocket</h2><div><p>Cafelogy is a cosy cafe in Sarsuna Satellite Township, decorated with plants and small pots. Students, couples and families come for the Chinese starters, the shakes and mocktails, and a table to sit and talk.</p><ul class="chips"><li>Dine-in</li><li>Chinese and cafe food</li><li>Shakes and mocktails</li><li>Birthday get-togethers</li><li>Plants and cosy seating</li></ul></div></div></section>
+<section id="menu" class="menu band"><div class="wrap"><h2>Best sellers</h2><div class="grid"><div class="item"><div><h3>Pan fried momo</h3><p>Crisp on one side, juicy inside</p></div><span class="price">₹150</span></div><div class="item"><div><h3>Crispy chilli babycorn</h3><p>Tossed with garlic and spring onion</p></div><span class="price">₹140</span></div><div class="item"><div><h3>Chicken strips</h3><p>Golden fried, with dip</p></div><span class="price">₹180</span></div><div class="item"><div><h3>Cheese chicken sandwich</h3><p>Toasted, loaded with cheese</p></div><span class="price">₹130</span></div><div class="item"><div><h3>Mixed Schezwan noodles</h3><p>Spicy, wok tossed</p></div><span class="price">₹190</span></div><div class="item"><div><h3>Honey glazed chicken</h3><p>With a squeeze of lemon</p></div><span class="price">₹220</span></div><div class="item"><div><h3>Cheese chicken pasta</h3><p>Creamy and filling</p></div><span class="price">₹200</span></div><div class="item"><div><h3>Mango milkshake</h3><p>Thick and cold</p></div><span class="price">₹120</span></div><div class="item"><div><h3>Mojito</h3><p>Mint and lime mocktail</p></div><span class="price">₹110</span></div><div class="item"><div><h3>Lemongrass tea</h3><p>Light and fresh</p></div><span class="price">₹60</span></div><div class="item"><div><h3>Cold coffee</h3><p>A cafe classic</p></div><span class="price">₹110</span></div><div class="item"><div><h3>Sizzler ice cream</h3><p>Served hot on a sizzling plate</p></div><span class="price">₹160</span></div></div><p class="note">Sample prices for this demo. Cafelogy&#x27;s real menu and prices go here.</p></div></section>
+<section id="offer" class="offer band"><div class="wrap"><div><h2>Celebrating a birthday?</h2><p>Book a table with friends and ask the team about a cake for the day.</p></div><a class="btn" href="#visit">Book on WhatsApp</a></div></section>
+<section class="band"><div class="wrap"><h2>Inside Cafelogy</h2><div class="gal"><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#eef6f0"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#1f4d3a"/><circle cx="60" cy="46" r="9" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg><span>The cafe corner</span></div><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#eef6f0"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#1f4d3a"/><circle cx="60" cy="46" r="9" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg><span>Plants and decor</span></div><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#eef6f0"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#1f4d3a"/><circle cx="60" cy="46" r="9" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg><span>Momo platter</span></div><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#eef6f0"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#1f4d3a"/><circle cx="60" cy="46" r="9" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg><span>Shakes and mocktails</span></div><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#eef6f0"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#1f4d3a"/><circle cx="60" cy="46" r="9" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg><span>Birthday table</span></div><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#eef6f0"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#1f4d3a" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#1f4d3a"/><circle cx="60" cy="46" r="9" fill="none" stroke="#1f4d3a" stroke-width="3"/></svg><span>Evening seating</span></div></div><p class="note">Photo spots for this demo. The owner's own photos go here.</p></div></section>
+<section id="reviews" class="band"><div class="wrap"><h2>What reviewers mention</h2><p><span class="big">4.4</span> from 1,280 public reviews</p><div class="revs"><div class="rev"><h3>Polite staff</h3><p>Reviewers often say the staff are polite and quick.</p></div><div class="rev"><h3>Fair prices</h3><p>Food is called good and reasonably priced.</p></div><div class="rev"><h3>A place to hang out</h3><p>Many come with friends, family or for a quiet chat.</p></div></div><p class="note">Themes summed up from public reviews. Real quotes go here with the owner's OK.</p></div></section>
+<section id="visit" class="visit band"><div class="wrap"><div><h2>Timings</h2><table class="hours"><tr><td>Every day</td><td>Opening time to confirm, closes 11 PM</td></tr></table>
+<div class="btns" style="margin-top:22px"><a class="btn pri" href="#visit">Call now</a><a class="btn" href="#visit">WhatsApp</a></div></div>
+<div><h2>Find us</h2><p>Sarsuna Satellite Township, near Sarsuna College, Kolkata</p><div class="map">Google Maps pin goes here</div></div></div></section>
+<footer class="band"><div class="wrap"><span><b>Cafelogy</b> · Sarsuna, Kolkata</span><span>Phone, WhatsApp and Instagram links go here</span><span>Website by Ravi Kumar</span></div></footer>
+</body></html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roy&#x27;s Core Fit demo site</title>
+<meta name="claude:search" content="A one-page demo website for a local business, with a menu or membership plans, photos, review highlights, timings and contact buttons. Bold colour bands, an illustrated hero and placeholder photos. Also called a landing page or small business site mock-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f1216;--ink:#eef1f6;--band:#1a1f27;--bandink:#eef1f6;--soft:#161b22;--ac:#2b59ff;--acink:#ffffff;--line:#2a313c;--hi:#7d9bff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:'Oswald',Impact,sans-serif;font-weight:700;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(40px,7vw,64px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:19px;margin:0 0 4px}
+p{margin:0 0 1em;max-width:62ch}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1160px;margin:0 auto}
+.demo{background:var(--ac);color:var(--acink);text-align:center;font-size:14px;font-weight:600;padding:8px 16px;position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;background:var(--band);color:var(--bandink);position:sticky;top:37px;z-index:4}
+.nav .brand{font-size:22px;margin:0}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap}.nav nav a{text-decoration:none;font-weight:600;padding:10px 0}
+.hero{background:var(--band);color:var(--bandink);padding-top:clamp(20px,3vw,40px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.kicker{font-weight:600;opacity:.85;margin-bottom:6px}
+.lead{font-size:18px;opacity:.92}
+.rating{display:inline-flex;gap:8px;align-items:baseline;background:rgba(255,255,255,.12);border-radius:999px;padding:6px 14px;margin-bottom:22px}
+.rating b{font-size:22px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor}
+.btn.pri{background:var(--ac);color:var(--acink);border-color:var(--ac)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.art svg{width:100%;height:auto;border-radius:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:16px 0 0}
+.chips li{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.menu{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.item{display:flex;justify-content:space-between;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.item p{margin:0;opacity:.75;font-size:15px}.price{font-weight:800;color:var(--ink);white-space:nowrap}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.plan{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px}
+.plan.hot{border:2px solid var(--ac)}
+.plan .amt{font-size:34px;font-weight:800;margin:6px 0 10px;color:var(--hi)}
+.plan ul{margin:0;padding-left:18px}
+.note{font-size:14px;opacity:.7;margin-top:14px}
+.offer{background:var(--ac);color:var(--acink)}
+.offer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.offer p{margin:0;font-size:18px}
+.offer .btn{background:var(--acink);color:var(--ac);border-color:var(--acink)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.tile{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--soft)}
+.tile span{display:block;padding:8px 12px;font-size:14px;font-weight:600}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.rev{border-left:4px solid var(--ac);padding:4px 0 4px 16px}
+.rev p{margin:0;opacity:.85}
+.big{font-size:clamp(44px,7vw,72px);font-weight:800;color:var(--hi);line-height:1}
+.visit{background:var(--band);color:var(--bandink)}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.18)}.hours td+td{text-align:right;font-weight:600}
+.map{border:2px dashed currentColor;border-radius:18px;min-height:180px;display:grid;place-items:center;text-align:center;padding:20px;opacity:.8}
+footer{font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+.trainers{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-top:24px}
+.trainer{background:var(--bg);border:1px dashed var(--line);border-radius:16px;padding:18px;text-align:center}
+.trainer .face{width:64px;height:64px;border-radius:50%;background:var(--line);margin:0 auto 10px}
+@media(max-width:760px){.hero .wrap,.about .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}.nav nav{gap:12px;font-size:15px}.art{order:-1}}
+</style></head><body>
+<div class="demo">Demo by Ravi Kumar · sample content · not the official Roy&#x27;s Core Fit website</div>
+<header class="nav"><span class="brand">Roy&#x27;s Core Fit</span><nav><a href="#menu">Plans</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav></header>
+<section class="hero band"><div class="wrap"><div><p class="kicker">Behala, Kolkata</p><h1>Roy&#x27;s Core Fit</h1><p class="lead">A clean, spacious gym in Behala with strength, cardio and one-to-one coaching.</p>
+<div class="rating"><b>5.0</b><span>rating from 126 reviews</span></div>
+<div class="btns"><a class="btn pri" href="#visit">Call now</a><a class="btn" href="#visit">WhatsApp</a><a class="btn" href="#offer">Book a free trial</a></div></div><div class="art"><svg viewBox="0 0 480 400" role="img" aria-label="Illustration of a barbell, dumbbells and a kettlebell on a gym floor">
+<rect width="480" height="400" fill="#14171c"/>
+<rect x="0" y="300" width="480" height="100" fill="#1d2129"/><rect x="0" y="300" width="480" height="4" fill="#2b59ff"/>
+<g><rect x="40" y="70" width="12" height="230" fill="#3a404c"/><rect x="200" y="70" width="12" height="230" fill="#3a404c"/><rect x="40" y="128" width="172" height="8" fill="#4a5160"/><rect x="40" y="196" width="172" height="8" fill="#4a5160"/>
+<g fill="#c9ced8"><rect x="60" y="112" width="34" height="16" rx="6"/><rect x="104" y="110" width="40" height="18" rx="6"/><rect x="154" y="108" width="40" height="20" rx="6"/><rect x="60" y="178" width="40" height="18" rx="6"/><rect x="110" y="176" width="40" height="20" rx="6"/><rect x="160" y="174" width="34" height="22" rx="6"/></g></g>
+<ellipse cx="250" cy="352" rx="220" ry="14" fill="#000" opacity=".5"/>
+<rect x="44" y="300" width="400" height="12" rx="6" fill="#aeb4c0"/>
+<g><rect x="70" y="240" width="34" height="130" rx="8" fill="#2b59ff"/><rect x="70" y="240" width="12" height="130" rx="6" fill="#5c80ff"/><rect x="110" y="258" width="26" height="94" rx="7" fill="#f2f4f8"/>
+<rect x="384" y="240" width="34" height="130" rx="8" fill="#2b59ff"/><rect x="384" y="240" width="12" height="130" rx="6" fill="#5c80ff"/><rect x="352" y="258" width="26" height="94" rx="7" fill="#f2f4f8"/></g>
+<g><path d="M270 200 q0 -40 40 -40 q40 0 40 40" fill="none" stroke="#c9ced8" stroke-width="14"/><circle cx="310" cy="236" r="46" fill="#3a404c"/><path d="M276 222 a46 46 0 0 1 30 -32" fill="none" stroke="#5a6272" stroke-width="8" stroke-linecap="round"/></g>
+</svg></div></div></section>
+<section class="about band"><div class="wrap"><h2>Train with a coach who knows your name</h2><div><p>Roy&#x27;s Core Fit is a neighbourhood gym near Behala Chowrasta, with a spacious floor kept clean. Teens and adults train here, with strength and cardio equipment and personal coaching.</p><ul class="chips"><li>Strength training</li><li>Cardio machines</li><li>Personal training</li><li>One-to-one coaching</li><li>Trial available</li></ul></div></div></section>
+<section id="menu" class="menu band"><div class="wrap"><h2>Membership plans</h2><div class="plans"><div class="plan"><h3>Monthly</h3><div class="amt">₹1,200</div><ul><li>Full gym floor</li><li>Cardio and strength</li><li>Trainer guidance</li></ul></div><div class="plan hot"><h3>Quarterly</h3><div class="amt">₹3,300</div><ul><li>Everything in monthly</li><li>Diet tips</li><li>Progress check each month</li></ul></div><div class="plan"><h3>Personal training</h3><div class="amt">On request</div><ul><li>One-to-one coach</li><li>Plan made for you</li><li>Flexible slot</li></ul></div></div><p class="note">Sample fees for this demo. Roy&#x27;s real plans and fees go here.</p></div></section>
+<section id="offer" class="offer band"><div class="wrap"><div><h2>Try a session first</h2><p>New here? Come in for a trial workout and meet the coach before you join.</p></div><a class="btn" href="#visit">Book a free trial</a></div></section>
+<section class="band"><div class="wrap"><h2>Inside Roy&#x27;s Core Fit</h2><div class="gal"><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#161b22"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#7d9bff" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#7d9bff"/><circle cx="60" cy="46" r="9" fill="none" stroke="#7d9bff" stroke-width="3"/></svg><span>Gym floor</span></div><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#161b22"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#7d9bff" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#7d9bff"/><circle cx="60" cy="46" r="9" fill="none" stroke="#7d9bff" stroke-width="3"/></svg><span>Strength area</span></div><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#161b22"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#7d9bff" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#7d9bff"/><circle cx="60" cy="46" r="9" fill="none" stroke="#7d9bff" stroke-width="3"/></svg><span>Cardio machines</span></div><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#161b22"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#7d9bff" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#7d9bff"/><circle cx="60" cy="46" r="9" fill="none" stroke="#7d9bff" stroke-width="3"/></svg><span>Coach with a member</span></div><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#161b22"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#7d9bff" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#7d9bff"/><circle cx="60" cy="46" r="9" fill="none" stroke="#7d9bff" stroke-width="3"/></svg><span>Before and after</span></div><div class="tile"><svg viewBox="0 0 120 90" aria-hidden="true"><rect width="120" height="90" fill="#161b22"/><rect x="38" y="30" width="44" height="32" rx="6" fill="none" stroke="#7d9bff" stroke-width="3"/><rect x="50" y="24" width="20" height="8" rx="2" fill="#7d9bff"/><circle cx="60" cy="46" r="9" fill="none" stroke="#7d9bff" stroke-width="3"/></svg><span>Front entrance</span></div></div><p class="note">Photo spots for this demo. The owner's own photos go here.</p></div></section>
+<section id="reviews" class="band"><div class="wrap"><h2>What reviewers mention</h2><p><span class="big">5.0</span> from 126 public reviews</p><div class="revs"><div class="rev"><h3>Clean and spacious</h3><p>Members mention a well kept, roomy floor.</p></div><div class="rev"><h3>Good coaching</h3><p>One-to-one attention comes up often.</p></div><div class="rev"><h3>For all ages</h3><p>Teens and adults both train here.</p></div></div><p class="note">Themes summed up from public reviews. Real quotes go here with the owner's OK.</p></div></section>
+<section id="visit" class="visit band"><div class="wrap"><div><h2>Timings</h2><table class="hours"><tr><td>Morning batch</td><td>Time to confirm</td></tr><tr><td>Evening batch</td><td>Time to confirm</td></tr></table>
+<div class="btns" style="margin-top:22px"><a class="btn pri" href="#visit">Call now</a><a class="btn" href="#visit">WhatsApp</a></div></div>
+<div><h2>Find us</h2><p>Near Behala Chowrasta, Kolkata</p><div class="map">Google Maps pin goes here</div></div></div></section>
+<footer class="band"><div class="wrap"><span><b>Roy&#x27;s Core Fit</b> · Behala, Kolkata</span><span>Phone, WhatsApp and Instagram links go here</span><span>Website by Ravi Kumar</span></div></footer>
+</body></html>
