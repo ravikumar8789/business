@@ -47,10 +47,12 @@
   margin: 0 0 1em;
 }
 
-.demo {
+.top {
   position: sticky;
   top: 0;
   z-index: 20;
+}
+.demo {
   background: var(--ac);
   color: #fff;
   text-align: center;
@@ -60,9 +62,6 @@
 }
 
 .nav {
-  position: sticky;
-  top: 33px;
-  z-index: 15;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -400,6 +399,15 @@
   width: 100%;
   aspect-ratio: 4 / 4.6;
   object-fit: cover;
+  object-position: center 25%;
+}
+.trainers,
+.gallery {
+  scrollbar-width: none;
+}
+.trainers::-webkit-scrollbar,
+.gallery::-webkit-scrollbar {
+  display: none;
 }
 .trainer div {
   padding: 16px 18px 20px;
@@ -762,4 +770,8 @@
   .page * {
     transition: none !important;
   }
+}
+
+.page section {
+  scroll-margin-top: 120px;
 }

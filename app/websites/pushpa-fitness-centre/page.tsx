@@ -43,12 +43,12 @@ const P = {
   group: "1517130038641-a774d04afb3c",
   women: "1518310383802-640c2de311b2",
   jumps: "1536922246289-88c42f957773",
-  dumbbell: "1546483875-ad9014c88eba",
   pulldown: "1571731956672-f2b94d7dd0cb",
   lift: "1541534741688-6078c6bfb5c5",
-  bench: "1584466977773-e625c37cdd50",
   fist: "1519311965067-36d3e5f33d39",
-  barbell: "1517838277536-f5f99be501cd",
+  coachMan: "1758875568932-0eefd3e60090",
+  coachWoman: "1595078475328-1ab05d0a6a0e",
+  coachPt: "1704223523303-a5ed14561b1f",
 };
 
 const steps = [
@@ -58,9 +58,9 @@ const steps = [
 ];
 
 const trainers = [
-  { role: "Strength coach", id: P.barbell },
-  { role: "Beginners and weight loss", id: P.dumbbell },
-  { role: "Personal training", id: P.bench },
+  { role: "Strength coach", id: P.coachMan },
+  { role: "Beginners and weight loss", id: P.coachWoman },
+  { role: "Personal training", id: P.coachPt },
 ];
 
 const plans = [
@@ -76,9 +76,9 @@ const plans = [
 ];
 
 const gallery = [
-  { id: P.group, label: "Gym floor" },
+  { id: P.group, label: "Group workouts" },
   { id: P.pulldown, label: "Machines" },
-  { id: P.women, label: "Group workouts" },
+  { id: P.women, label: "Dumbbell training" },
   { id: P.lift, label: "Weights area" },
   { id: P.spot, label: "Trainer at work" },
 ];
@@ -93,6 +93,7 @@ export default function PushpaFitness() {
   return (
     <div className={s.page}>
       <link rel="stylesheet" href={FONTS} precedence="default" />
+      <div className={s.top}>
       <div className={s.demo}>Demo by Ravi Kumar · sample content · not the official Pushpa Fitness Centre website</div>
 
       <header className={s.nav}>
@@ -107,6 +108,7 @@ export default function PushpaFitness() {
         </nav>
         <a href="#visit" className={s.navCta}>Call now</a>
       </header>
+      </div>
 
       <section id="top" className={s.hero}>
         <div className={s.heroText}>
