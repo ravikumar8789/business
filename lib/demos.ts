@@ -24,7 +24,8 @@ export const demos: Demo[] = [
     slug: "pushpa-fitness-centre",
     category: "gym",
     name: "Pushpa Fitness Centre",
-    summary: "Plans, trainers, batch timings and a first-visit offer.",
+    summary: "Warm, friendly gym site with a free first workout, trainers and batch timings.",
+    custom: true,
   },
   {
     slug: "cafelogy",
