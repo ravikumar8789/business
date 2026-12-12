@@ -30,7 +30,7 @@ const tags = ["House favourite", "Juicy", "Cheesy", "Crunchy", "Sweet tooth", "B
 const gallery = [
   { id: P.bulbs, label: "Warm lights inside" },
   { id: P.outdoor, label: "Outdoor seats" },
-  { id: P.tray, label: "Burger and fries" },
+  { id: P.tray, label: "Sandwich and fries" },
   { id: P.matchaTray, label: "Matcha and brownie" },
   { id: P.friends, label: "Table for the gang" },
   { id: P.canopy, label: "Evenings outside" },
