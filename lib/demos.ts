@@ -41,6 +41,20 @@ export const demos: Demo[] = [
     summary: "Bold, playful burger cafe site with a build-your-combo picker and online ordering.",
     custom: true,
   },
+  {
+    slug: "meraki-fitness-studio",
+    category: "gym",
+    name: "Meraki Fitness Studio",
+    summary: "Dark, steel-and-copper gym site with a goal planner, timings and a free trial.",
+    custom: true,
+  },
+  {
+    slug: "celestial-cafe",
+    category: "cafe",
+    name: "Celestial Cafe",
+    summary: "Starry night-sky cafe site with a time-of-day picker, signatures and full menu.",
+    custom: true,
+  },
 ];
 
 export function findDemo(slug: string) {
