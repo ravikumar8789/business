@@ -25,7 +25,7 @@ function Img({ id, alt, sizes, className, eager }: { id: string; alt: string; si
 const bestsellers = [
   { name: "Strawberry delight", text: "Soft sponge, fresh cream and strawberry layers.", price: 330, id: P.strawberry, alt: "Slice of strawberry cream cake" },
   { name: "Chocolate delight", text: "Rich, layered and everyone's first pick.", price: 350, id: P.chocolate, alt: "Chocolate layer cake" },
-  { name: "Mango mousse", text: "Light, cool and full of mango.", price: 380, id: P.mango, alt: "Fruit dessert in a glass" },
+  { name: "Rainbow sprinkle", text: "Bright layers and sprinkles, a birthday favourite.", price: 360, id: P.birthday, alt: "Rainbow layer cake with sprinkles" },
   { name: "Black forest", text: "The classic, with cherries and cream.", price: 300, id: P.forest, alt: "Black forest cake" },
 ];
 
@@ -152,7 +152,7 @@ export default function Pannas() {
           <Img id={P.counter} alt="Bakery counter with cakes" sizes="(max-width: 700px) 100vw, 66vw" />
           <Img id={P.cupcakes} alt="Cupcakes with cream" sizes="(max-width: 700px) 50vw, 33vw" />
           <Img id={P.pastries} alt="Tray of pastries" sizes="(max-width: 700px) 50vw, 33vw" />
-          <Img id={P.birthday} alt="Birthday cake with candles" sizes="(max-width: 700px) 100vw, 33vw" />
+          <Img id={P.mango} alt="Strawberry pudding cups" sizes="(max-width: 700px) 100vw, 33vw" />
         </div>
         <p className={s.note}>Stock photos for this demo. Panna&apos;s own photos go here.</p>
       </section>
