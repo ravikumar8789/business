@@ -6,7 +6,7 @@ export const srcSet = (id: string) => [320, 480, 800, 1200, 1800].map((w) => `${
 
 export const P = {
   doubleBurger: "1572802419224-296b0aeee0d9",
-  burger: "1550547660-d9450f859349",
+  burger: "1568901346375-23c9450c58cd",
   sandwich: "1528735602780-2552fd46c7af",
   nachos: "1570466199120-80bba1eabad7",
   rolls: "1515022376298-7333f33e704b",

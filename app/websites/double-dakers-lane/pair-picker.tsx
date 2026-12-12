@@ -6,8 +6,9 @@ import { bites, sips, photo, type Item } from "./photos";
 
 function Choices({ label, items, picked, onPick }: { label: string; items: Item[]; picked: number; onPick: (i: number) => void }) {
   return (
-    <fieldset className={s.choices}>
-      <legend>{label}</legend>
+    <div role="group" aria-label={label}>
+      <p className={s.choiceLabel}>{label}</p>
+      <div className={s.choices}>
       {items.map((it, i) => (
         <button
           key={it.name}
@@ -21,7 +22,8 @@ function Choices({ label, items, picked, onPick }: { label: string; items: Item[
           <b>₹{it.price}</b>
         </button>
       ))}
-    </fieldset>
+      </div>
+    </div>
   );
 }
 

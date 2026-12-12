@@ -25,7 +25,7 @@ function Img({ id, alt, sizes, className, eager }: { id: string; alt: string; si
 
 const ticker = ["Tandoori chicken sandwich", "Loaded burgers", "BBQ nachos", "Cold brews", "Brownie & ice cream", "Matcha shakes"];
 
-const tags = ["House favourite", "Egg on top", "Cheesy", "Crunchy", "Sweet tooth", "Bright green", "Hot or cold", "Break time"];
+const tags = ["House favourite", "Juicy", "Cheesy", "Crunchy", "Sweet tooth", "Bright green", "Hot or cold", "Break time"];
 
 const gallery = [
   { id: P.bulbs, label: "Warm lights inside" },
