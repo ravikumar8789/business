@@ -29,3 +29,7 @@
 .back{display:inline-block;margin-bottom:18px;font-weight:600;text-decoration:none;opacity:.85}
 .footer{font-size:14px;opacity:.75}
 @media(prefers-reduced-motion:reduce){.card{transition:none}}
+.full{min-height:100vh;display:grid;align-items:center;padding:clamp(36px,6vw,80px) max(5vw,16px)}
+.link{display:inline-block;font-weight:700;font-size:18px;margin:8px 0 28px;color:#fff !important}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btnAlt{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor}

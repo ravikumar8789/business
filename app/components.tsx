@@ -1,34 +1,31 @@
 import Link from "next/link";
-import { categories, demos, type Category } from "@/lib/demos";
+import { demos } from "@/lib/demos";
+import { contact } from "@/lib/contact";
 import s from "./site.module.css";
 
 export const SITE_FONTS =
   "https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Inter:wght@400;600;800&display=swap";
 
-export function DemoCards({ category }: { category: Category }) {
+export function DemoCards() {
   return (
     <div className={s.cards}>
-      {demos
-        .filter((d) => d.category === category)
-        .map((d) => (
-          <Link key={d.slug} className={s.card} href={`/${d.category}/${d.slug}`}>
-            <span className={s.tag}>{d.category}</span>
-            <h3>{d.name}</h3>
-            <p>{d.summary}</p>
-            <span className={s.go}>Open demo →</span>
-          </Link>
-        ))}
+      {demos.map((d) => (
+        <Link key={d.slug} className={s.card} href={`/websites/${d.slug}`}>
+          <span className={s.tag}>{d.category}</span>
+          <h3>{d.name}</h3>
+          <p>{d.summary}</p>
+          <span className={s.go}>Open website →</span>
+        </Link>
+      ))}
     </div>
   );
 }
 
-export function SampleNote() {
+export function Contact() {
   return (
-    <p className={s.small}>
-      These are sample designs. Prices and photos on them are placeholders, and they are not the
-      businesses&apos; official websites.
-    </p>
+    <div className={s.contact}>
+      <a className={s.btn} href={contact.whatsappLink}>WhatsApp {contact.whatsappDisplay}</a>
+      <a className={s.btnAlt} href={`mailto:${contact.email}`}>{contact.email}</a>
+    </div>
   );
 }
-
-export const categoryList = Object.keys(categories) as Category[];

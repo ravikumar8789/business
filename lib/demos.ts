@@ -10,17 +10,6 @@ export type Demo = {
   summary: string;
 };
 
-export const categories: Record<Category, { title: string; blurb: string }> = {
-  gym: {
-    title: "Gym websites",
-    blurb: "Membership plans, trainers, batch timings and a free-trial button.",
-  },
-  cafe: {
-    title: "Cafe websites",
-    blurb: "Menu with prices, photos, reviews and WhatsApp or online ordering.",
-  },
-};
-
 export const demos: Demo[] = [
   {
     slug: "roys-core-fit",
@@ -48,12 +37,8 @@ export const demos: Demo[] = [
   },
 ];
 
-export function isCategory(value: string): value is Category {
-  return value in categories;
-}
-
-export function findDemo(category: string, slug: string) {
-  return demos.find((d) => d.category === category && d.slug === slug);
+export function findDemo(slug: string) {
+  return demos.find((d) => d.slug === slug);
 }
 
 /** Splits a demo's saved HTML file into its font links, CSS and body markup. */

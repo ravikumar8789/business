@@ -5,20 +5,20 @@ import { demos, findDemo, loadDemoHtml } from "@/lib/demos";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return demos.map((d) => ({ category: d.category, slug: d.slug }));
+  return demos.map((d) => ({ slug: d.slug }));
 }
 
-type Props = { params: Promise<{ category: string; slug: string }> };
+type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { category, slug } = await params;
-  const demo = findDemo(category, slug);
+  const { slug } = await params;
+  const demo = findDemo(slug);
   return demo ? { title: `${demo.name} demo site` } : {};
 }
 
 export default async function DemoPage({ params }: Props) {
-  const { category, slug } = await params;
-  const demo = findDemo(category, slug);
+  const { slug } = await params;
+  const demo = findDemo(slug);
   if (!demo) notFound();
   // Each demo is a finished one-page design kept as HTML in content/demos.
   const { css, body, fonts } = loadDemoHtml(demo.slug);
