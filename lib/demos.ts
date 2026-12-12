@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export type Category = "gym" | "cafe";
+export type Category = "gym" | "cafe" | "bakery";
 
 export type Demo = {
   slug: string;
@@ -67,6 +67,13 @@ export const demos: Demo[] = [
     category: "cafe",
     name: "Ya Burger Cafe",
     summary: "Neon late-night burger cafe site with a live open-now badge, menu tabs and platter deals.",
+    custom: true,
+  },
+  {
+    slug: "pannas-fresh-n-bakes",
+    category: "bakery",
+    name: "Panna's Fresh N Bakes",
+    summary: "Warm, pastel bakery site with bestsellers, a cake planner with rough prices and fresh-daily bakes.",
     custom: true,
   },
 ];

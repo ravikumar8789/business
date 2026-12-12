@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Contact, SITE_FONTS } from "./components";
 import s from "./site.module.css";
 
@@ -10,7 +9,6 @@ export default function Home() {
         <p className={s.kicker}>Ravi Kumar · Kolkata</p>
         <h1>We make websites for every business</h1>
         <p className={s.lead}>Shops, gyms, cafes, clinics, salons and more.</p>
-        <Link className={s.link} href="/websites">See websites we&apos;ve made →</Link>
         <Contact />
       </div>
     </div>
