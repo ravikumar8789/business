@@ -3,9 +3,9 @@
 import { useState } from "react";
 import s from "./kit.module.css";
 import { money, photo, srcSet } from "./photo";
-import type { Menu } from "./types";
+import type { Currency, Menu } from "./types";
 
-export default function MenuTray({ menu, currency = "INR" }: { menu: Menu; currency?: "INR" | "GBP" }) {
+export default function MenuTray({ menu, currency = "INR" }: { menu: Menu; currency?: Currency }) {
   const rupees = (n: number) => money(n, currency);
   const [tab, setTab] = useState(menu.tabs[0].key);
   const [tray, setTray] = useState<Record<string, number>>({});

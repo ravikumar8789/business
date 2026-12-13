@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export type Category = "gym" | "cafe" | "bakery" | "barber" | "florist" | "dog groomer" | "boxing gym";
+export type Category = "gym" | "cafe" | "bakery" | "barber" | "florist" | "dog groomer" | "boxing gym" | "salon" | "auto repair" | "child care" | "diner";
 
 export type Demo = {
   slug: string;
@@ -123,6 +123,41 @@ export const demos: Demo[] = [
     category: "dog groomer",
     name: "Classy Canines",
     summary: "Friendly teal dog grooming site for Birmingham with prices by dog size.",
+    custom: true,
+  },
+  {
+    slug: "sweet-jacks-bakery-justin",
+    category: "bakery",
+    name: "Sweet Jacks Bakery",
+    summary: "Pink-and-cream home bakery site for Justin, Texas with a cake order list and cake message.",
+    custom: true,
+  },
+  {
+    slug: "hair-shed-georgetown",
+    category: "salon",
+    name: "Hair Shed",
+    summary: "Barn-red family salon site for Georgetown, Kentucky with a service list and booking.",
+    custom: true,
+  },
+  {
+    slug: "lind-automotive-gahanna",
+    category: "auto repair",
+    name: "Lind Automotive",
+    summary: "Navy-and-yellow auto repair site for Gahanna, Ohio with a build-your-estimate list.",
+    custom: true,
+  },
+  {
+    slug: "kikis-kids-learning-center",
+    category: "child care",
+    name: "Kiki's Kids Learning Center",
+    summary: "Bright, friendly child care site for West Point, Iowa with programs by age and a tour request.",
+    custom: true,
+  },
+  {
+    slug: "esthers-family-diner",
+    category: "diner",
+    name: "Esther's Family Diner",
+    summary: "Retro red-and-turquoise diner site for Fort Sumner, New Mexico with a takeout menu.",
     custom: true,
   },
 ];

@@ -1,3 +1,5 @@
+export type Currency = "INR" | "GBP" | "USD";
+
 export type Photo = { id: string; alt: string };
 
 export type Theme = {
@@ -62,8 +64,8 @@ export type DemoConfig = {
   name: string;
   logo: string;
   area: string;
-  /** Prices show in rupees unless this says pounds. */
-  currency?: "INR" | "GBP";
+  /** Prices show in rupees unless this says pounds or dollars. */
+  currency?: Currency;
   /** Time zone the open badge counts in. Defaults to India. */
   timeZone?: string;
   theme: Theme;

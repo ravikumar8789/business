@@ -6,7 +6,11 @@ export const srcSet = (id: string) => [320, 480, 800, 1200, 1800].map((w) => `${
 
 export const rupees = (n: number) => `₹${n.toLocaleString("en-IN")}`;
 
-export const money = (n: number, currency: "INR" | "GBP" = "INR") =>
+const decimals = (n: number) => ({ minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+
+export const money = (n: number, currency: "INR" | "GBP" | "USD" = "INR") =>
   currency === "GBP"
-    ? `£${n.toLocaleString("en-GB", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })}`
-    : rupees(n);
+    ? `£${n.toLocaleString("en-GB", decimals(n))}`
+    : currency === "USD"
+      ? `$${n.toLocaleString("en-US", decimals(n))}`
+      : rupees(n);
