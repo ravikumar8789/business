@@ -56,6 +56,7 @@ export default function LocalDemo({ config: c }: { config: DemoConfig }) {
   } as CSSProperties;
 
   const isMenu = c.interactive.kind === "menu";
+  const vb = c.visit.buttons ?? ["Call", "WhatsApp", "Directions"];
   const inter = c.interactive;
 
   const heroText = (
@@ -66,6 +67,7 @@ export default function LocalDemo({ config: c }: { config: DemoConfig }) {
         close={c.visit.close}
         closedDay={c.visit.closedDay}
         fallback={c.visit.hours}
+        tz={c.timeZone}
       />
       <p className={s.kicker}>{c.hero.kicker}</p>
       <h1 className={`${s.display} ${s.heroTitle}`}>
@@ -191,7 +193,7 @@ export default function LocalDemo({ config: c }: { config: DemoConfig }) {
               <Hl text={inter.title} />
             </h2>
             <p className={s.lead}>{inter.lead}</p>
-            {inter.kind === "menu" ? <MenuTray menu={inter} /> : <PlanPicker plans={inter} />}
+            {inter.kind === "menu" ? <MenuTray menu={inter} currency={c.currency} /> : <PlanPicker plans={inter} />}
             {inter.kind === "plans" && (
               <div className={s.plans}>
                 {inter.plans.map((p) => (
@@ -251,7 +253,8 @@ export default function LocalDemo({ config: c }: { config: DemoConfig }) {
               ))}
             </div>
             <p className={s.sample}>
-              Sample: themes taken from public reviews and written in our own words. Real reviews go here.
+              {c.reviews.note ??
+                "Sample: themes taken from public reviews and written in our own words. Real reviews go here."}
             </p>
           </div>
         </section>
@@ -271,6 +274,7 @@ export default function LocalDemo({ config: c }: { config: DemoConfig }) {
                 close={c.visit.close}
                 closedDay={c.visit.closedDay}
                 fallback={c.visit.hours}
+                tz={c.timeZone}
               />
               <div className={s.visitRow}>
                 <span>Hours</span>
@@ -282,16 +286,20 @@ export default function LocalDemo({ config: c }: { config: DemoConfig }) {
               </div>
               <div className={s.visitBtns}>
                 <a href="#visit" className={`${s.btn} ${s.btnMain}`}>
-                  Call
+                  {vb[0]}
                 </a>
                 <a href="#visit" className={`${s.btn} ${s.btnGhost}`}>
-                  WhatsApp
+                  {vb[1]}
                 </a>
                 <a href="#visit" className={`${s.btn} ${s.btnGhost}`}>
-                  Directions
+                  {vb[2]}
                 </a>
               </div>
-              <p className={s.sample}>In this demo the buttons are placeholders. On the live site they call, open WhatsApp and open Maps.</p>
+              <p className={s.sample}>
+                {c.visit.buttons
+                  ? "In this demo the buttons are placeholders. On the live site they open booking, email and Maps."
+                  : "In this demo the buttons are placeholders. On the live site they call, open WhatsApp and open Maps."}
+              </p>
             </div>
           </div>
         </section>

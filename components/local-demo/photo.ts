@@ -5,3 +5,8 @@ export const photo = (id: string, w: number) =>
 export const srcSet = (id: string) => [320, 480, 800, 1200, 1800].map((w) => `${photo(id, w)} ${w}w`).join(", ");
 
 export const rupees = (n: number) => `₹${n.toLocaleString("en-IN")}`;
+
+export const money = (n: number, currency: "INR" | "GBP" = "INR") =>
+  currency === "GBP"
+    ? `£${n.toLocaleString("en-GB", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })}`
+    : rupees(n);

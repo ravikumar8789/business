@@ -2,10 +2,11 @@
 
 import { useState } from "react";
 import s from "./kit.module.css";
-import { photo, rupees, srcSet } from "./photo";
+import { money, photo, srcSet } from "./photo";
 import type { Menu } from "./types";
 
-export default function MenuTray({ menu }: { menu: Menu }) {
+export default function MenuTray({ menu, currency = "INR" }: { menu: Menu; currency?: "INR" | "GBP" }) {
+  const rupees = (n: number) => money(n, currency);
   const [tab, setTab] = useState(menu.tabs[0].key);
   const [tray, setTray] = useState<Record<string, number>>({});
   const [note, setNote] = useState("");
@@ -101,8 +102,8 @@ export default function MenuTray({ menu }: { menu: Menu }) {
             </>
           ) : (
             <>
-              <strong>Your order is empty</strong>
-              <span>Tap Add on anything you like.</span>
+              <strong>{menu.emptyTitle ?? "Your order is empty"}</strong>
+              <span>{menu.emptyText ?? "Tap Add on anything you like."}</span>
             </>
           )}
         </div>

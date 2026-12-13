@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export type Category = "gym" | "cafe" | "bakery";
+export type Category = "gym" | "cafe" | "bakery" | "barber" | "florist" | "dog groomer" | "boxing gym";
 
 export type Demo = {
   slug: string;
@@ -88,6 +88,41 @@ export const demos: Demo[] = [
     category: "cafe",
     name: "Cafe Amado",
     summary: "Sunlit peach brunch cafe site with a plan-your-table menu.",
+    custom: true,
+  },
+  {
+    slug: "best-look-barbers-leeds",
+    category: "barber",
+    name: "Best Look Barbers",
+    summary: "Dark, brass-trimmed barber site for Leeds with real prices and a book-your-slot list.",
+    custom: true,
+  },
+  {
+    slug: "bruks-cafe-york",
+    category: "cafe",
+    name: "Bruks Cafe",
+    summary: "Warm green-and-cream York cafe site with an order-for-collection menu.",
+    custom: true,
+  },
+  {
+    slug: "flower-folk-reepham",
+    category: "florist",
+    name: "Flower Folk",
+    summary: "Soft pink-and-sage florist site for Norfolk with a bouquet builder and card message.",
+    custom: true,
+  },
+  {
+    slug: "community-boxing-gym-leicester",
+    category: "boxing gym",
+    name: "The Community Boxing Gym",
+    summary: "Bold red-and-black boxing gym site for Leicester with goals, plans and a free class.",
+    custom: true,
+  },
+  {
+    slug: "classy-canines-birmingham",
+    category: "dog groomer",
+    name: "Classy Canines",
+    summary: "Friendly teal dog grooming site for Birmingham with prices by dog size.",
     custom: true,
   },
 ];

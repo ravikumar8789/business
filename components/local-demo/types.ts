@@ -33,6 +33,9 @@ export type Menu = {
   lead: string;
   tabs: MenuTab[];
   cta: string;
+  /** Words for the empty tray, for service lists that aren't an "order". */
+  emptyTitle?: string;
+  emptyText?: string;
   /** Optional free-text line kept with the order, like a cake message. */
   noteLabel?: string;
   notePlaceholder?: string;
@@ -57,6 +60,10 @@ export type DemoConfig = {
   name: string;
   logo: string;
   area: string;
+  /** Prices show in rupees unless this says pounds. */
+  currency?: "INR" | "GBP";
+  /** Time zone the open badge counts in. Defaults to India. */
+  timeZone?: string;
   theme: Theme;
   heroStyle: "split" | "full";
   hero: {
@@ -75,16 +82,19 @@ export type DemoConfig = {
   features: { kicker: string; title: string; cards: { title: string; text: string; photo: Photo }[] };
   interactive: Menu | Plans;
   gallery: { kicker: string; title: string; photos: Photo[] };
-  reviews: { title: string; themes: { title: string; text: string }[] };
+  reviews: { title: string; themes: { title: string; text: string }[]; note?: string };
   visit: {
     title: string;
     hours: string;
-    /** Minutes after IST midnight. A close past midnight is written above 1440. */
+    /** Minutes after local midnight. A close past midnight is written above 1440. */
     open: number;
     close: number;
-    closedDay?: number;
+    /** 0 is Sunday. One day or several. */
+    closedDay?: number | number[];
     address: string;
     note: string;
+    /** Labels for the three visit buttons. Defaults to Call, WhatsApp, Directions. */
+    buttons?: [string, string, string];
   };
   bar: [string, string, string];
 };
