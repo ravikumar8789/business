@@ -30,8 +30,8 @@ const config: DemoConfig = {
   hero: {
     kicker: "Cafe · Arera Colony",
     title: "Brunch, sunlight and a little *amado*",
-    lead: "Amado means “in love”. Fluffy pancakes, hearty burgers, wood-fired style pizzas and desserts in a sunlit room full of plants.",
-    photo: { id: "1762275160954-8e838b53f677", alt: "Sunlit cafe with plants and wooden furniture" },
+    lead: "Amado means “in love”. Fluffy pancakes, hearty burgers, pizzas and desserts in a sunlit room full of plants.",
+    photo: { id: "1501339847302-ac426a4a7cbb", alt: "Cosy cafe corner with warm light" },
     primary: "See the menu",
     secondary: "Book a table",
     sticker: "About ₹1,000 for two",
@@ -72,7 +72,7 @@ const config: DemoConfig = {
       {
         title: "Desserts",
         text: "Chocolate truffle cake and orange marmalade doughnuts to end on a sweet note.",
-        photo: { id: "1551024506-0bccd828d307", alt: "Chocolate dessert" },
+        photo: { id: "1578985545062-69928b1d9587", alt: "Chocolate cake" },
       },
     ],
   },
@@ -95,7 +95,7 @@ const config: DemoConfig = {
       {
         key: "mains",
         label: "Burgers & pizza",
-        photo: { id: "1597289124948-688c1a35cb48", alt: "Pizza" },
+        photo: { id: "1568901346375-23c9450c58cd", alt: "Burger" },
         items: [
           { name: "Amado Burger", note: "House signature, with fries", price: 340 },
           { name: "Margherita pizza", note: "Tomato, basil, mozzarella", price: 380 },
@@ -114,7 +114,7 @@ const config: DemoConfig = {
       {
         key: "dessert",
         label: "Desserts",
-        photo: { id: "1551024506-0bccd828d307", alt: "Chocolate dessert" },
+        photo: { id: "1578985545062-69928b1d9587", alt: "Chocolate cake" },
         items: [
           { name: "Chocolate truffle cake", note: "Rich and dark", price: 220 },
           { name: "Orange marmalade doughnut", note: "Soft and zesty", price: 180 },
@@ -133,7 +133,7 @@ const config: DemoConfig = {
       { id: "1562376552-0d160a2f238d", alt: "Waffle" },
       { id: "1509042239860-f550ce710b93", alt: "Latte" },
       { id: "1528207776546-365bb710ee93", alt: "Pancakes" },
-      { id: "1501339847302-ac426a4a7cbb", alt: "Cosy corner" },
+      { id: "1544787219-7f47ccb76574", alt: "Coffee with cookies" },
     ],
   },
   reviews: {

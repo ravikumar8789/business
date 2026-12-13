@@ -53,7 +53,7 @@ const config: DemoConfig = {
       "Bakes like the croissant kunafa",
       "Cosy decor and attentive service",
     ],
-    photo: { id: "1544787219-7f47ccb76574", alt: "Cappuccino in a cup" },
+    photo: { id: "1544787219-7f47ccb76574", alt: "Coffee with cookies" },
   },
   features: {
     kicker: "Made for you",
@@ -85,7 +85,7 @@ const config: DemoConfig = {
       {
         key: "coffee",
         label: "Coffee",
-        photo: { id: "1544787219-7f47ccb76574", alt: "Cappuccino" },
+        photo: { id: "1544787219-7f47ccb76574", alt: "Coffee with cookies" },
         items: [
           { name: "Cappuccino", note: "Milky and smooth", price: 60 },
           { name: "Latte", note: "Light and creamy", price: 70 },

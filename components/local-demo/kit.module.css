@@ -394,6 +394,9 @@
 .band .foot {
   color: color-mix(in srgb, var(--band-ink) 72%, transparent);
 }
+.band .kicker {
+  color: var(--accent2);
+}
 .foot {
   font-size: 14px;
   margin: 22px 0 0;
@@ -709,6 +712,7 @@
   align-items: start;
 }
 .visitCard {
+  color: var(--ink);
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: calc(var(--radius) * 2);
@@ -740,7 +744,8 @@
 
 /* Open badge */
 .badge {
-  display: inline-flex;
+  display: flex;
+  width: fit-content;
   align-items: center;
   gap: 10px;
   margin: 0 0 20px;

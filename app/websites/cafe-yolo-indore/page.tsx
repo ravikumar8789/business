@@ -107,7 +107,7 @@ const config: DemoConfig = {
       {
         key: "pasta",
         label: "Pasta & bakes",
-        photo: { id: "1709429790175-b02bb1b19207", alt: "Baked lasagna" },
+        photo: { id: "1597289124948-688c1a35cb48", alt: "Cheesy baked dish" },
         items: [
           { name: "Indian Macaroni", note: "Masala style", price: 190 },
           { name: "Arrabbiata", note: "Spicy red sauce", price: 230 },
@@ -135,9 +135,9 @@ const config: DemoConfig = {
     title: "Good food, *good company*",
     photos: [
       { id: "1555396273-367ea4eb4db5", alt: "Cafe interior" },
-      { id: "1612929633738-8fe44f7ec841", alt: "Pasta dish" },
-      { id: "1517487881594-2787fef5ebf7", alt: "Cold coffee" },
-      { id: "1597289124948-688c1a35cb48", alt: "Pizza" },
+      { id: "1597289124948-688c1a35cb48", alt: "Cheesy baked dish" },
+      { id: "1517487881594-2787fef5ebf7", alt: "Coffee cup" },
+      { id: "1515022376298-7333f33e704b", alt: "Wraps and rolls" },
       { id: "1509042239860-f550ce710b93", alt: "Latte" },
     ],
   },

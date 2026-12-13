@@ -67,7 +67,7 @@ const config: DemoConfig = {
       {
         title: "Donuts and pastries",
         text: "Glazed donuts, pastries and cupcakes for an evening treat or an office box.",
-        photo: { id: "1551024601-bec78aea704b", alt: "Glazed donuts" },
+        photo: { id: "1551024601-bec78aea704b", alt: "Donuts with sprinkles and chocolate" },
       },
       {
         title: "Breads and pies",
