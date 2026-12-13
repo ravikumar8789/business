@@ -83,6 +83,13 @@ export const demos: Demo[] = [
     summary: "Night-sky rooftop cafe site with twinkling lights, an open-now badge and a tap-to-add menu with a running total.",
     custom: true,
   },
+  {
+    slug: "the-cake-factory-patna",
+    category: "bakery",
+    name: "The Cake Factory",
+    summary: "Cheerful Patna cake shop site with a design-your-cake picker, live message preview, mithai counter and bakery list.",
+    custom: true,
+  },
 ];
 
 export function findDemo(slug: string) {
