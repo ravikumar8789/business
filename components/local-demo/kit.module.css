@@ -864,6 +864,10 @@
   .page {
     font-size: 16px;
   }
+  .nav {
+    position: relative;
+    top: 0;
+  }
   .navIn .btn {
     display: none;
   }
