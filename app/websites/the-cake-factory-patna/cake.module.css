@@ -455,6 +455,15 @@
   line-height: 1.35;
   display: block;
 }
+.cakePrice small {
+  display: block;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  line-height: 1;
+  text-align: right;
+}
 .cakePrice {
   font-family: "Baloo 2", sans-serif;
   font-weight: 800;
@@ -475,34 +484,34 @@
   background: #fff;
   color: var(--ink);
 }
-.switchRow {
+.sizes {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 8px;
   font-weight: 800;
 }
-.switch,
-.switchOn {
-  width: 56px;
-  height: 32px;
-  border-radius: 999px;
-  border: none;
-  padding: 4px;
-  background: var(--line);
-  cursor: pointer;
-  display: flex;
+.sizes > span {
+  margin-right: auto;
 }
-.switchOn {
-  background: var(--mintDeep);
-  justify-content: flex-end;
-}
-.switch span,
-.switchOn span {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
+.size,
+.sizeOn {
+  font: inherit;
+  font-weight: 800;
+  padding: 9px 16px;
+  border-radius: 12px;
+  border: 2px solid var(--line);
   background: #fff;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  color: var(--cocoa);
+  cursor: pointer;
+}
+.sizeOn {
+  background: var(--mintDeep);
+  border-color: var(--mintDeep);
+  color: #fff;
+}
+.size:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
 }
 .summary {
   display: flex;
