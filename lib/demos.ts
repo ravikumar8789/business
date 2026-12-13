@@ -21,24 +21,10 @@ export const demos: Demo[] = [
     custom: true,
   },
   {
-    slug: "pushpa-fitness-centre",
-    category: "gym",
-    name: "Pushpa Fitness Centre",
-    summary: "Warm, friendly gym site with a free first workout, trainers and batch timings.",
-    custom: true,
-  },
-  {
     slug: "cafelogy",
     category: "cafe",
     name: "Cafelogy",
     summary: "Leafy, cosy cafe site with a tabbed menu, food photos and WhatsApp ordering.",
-    custom: true,
-  },
-  {
-    slug: "double-dakers-lane",
-    category: "cafe",
-    name: "Double Daker's Lane",
-    summary: "Bold, playful burger cafe site with a build-your-combo picker and online ordering.",
     custom: true,
   },
   {
@@ -63,31 +49,10 @@ export const demos: Demo[] = [
     custom: true,
   },
   {
-    slug: "ya-burger-cafe",
-    category: "cafe",
-    name: "Ya Burger Cafe",
-    summary: "Neon late-night burger cafe site with a live open-now badge, menu tabs and platter deals.",
-    custom: true,
-  },
-  {
     slug: "pannas-fresh-n-bakes",
     category: "bakery",
     name: "Panna's Fresh N Bakes",
     summary: "Warm, pastel bakery site with bestsellers, a cake planner with rough prices and fresh-daily bakes.",
-    custom: true,
-  },
-  {
-    slug: "rasona-rooftop-cafe",
-    category: "cafe",
-    name: "Rasona Rooftop Cafe",
-    summary: "Night-sky rooftop cafe site with twinkling lights, an open-now badge and a tap-to-add menu with a running total.",
-    custom: true,
-  },
-  {
-    slug: "the-cake-factory-patna",
-    category: "bakery",
-    name: "The Cake Factory",
-    summary: "Cheerful Patna cake shop site with a design-your-cake picker, live message preview, mithai counter and bakery list.",
     custom: true,
   },
 ];
