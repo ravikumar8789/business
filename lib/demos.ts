@@ -76,6 +76,13 @@ export const demos: Demo[] = [
     summary: "Warm, pastel bakery site with bestsellers, a cake planner with rough prices and fresh-daily bakes.",
     custom: true,
   },
+  {
+    slug: "rasona-rooftop-cafe",
+    category: "cafe",
+    name: "Rasona Rooftop Cafe",
+    summary: "Night-sky rooftop cafe site with twinkling lights, an open-now badge and a tap-to-add menu with a running total.",
+    custom: true,
+  },
 ];
 
 export function findDemo(slug: string) {
