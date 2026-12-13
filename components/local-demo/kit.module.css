@@ -232,6 +232,9 @@
   z-index: 1;
   padding: 120px 0 72px;
 }
+.heroFull .kicker {
+  color: color-mix(in srgb, var(--accent) 60%, #fff);
+}
 .heroFull .heroLead {
   color: rgba(255, 255, 255, 0.85);
 }

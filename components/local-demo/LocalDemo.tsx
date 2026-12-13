@@ -100,7 +100,7 @@ export default function LocalDemo({ config: c }: { config: DemoConfig }) {
           </a>
           <nav className={s.links} aria-label="Sections">
             <a href="#about">About</a>
-            <a href={isMenu ? "#menu" : "#plans"}>{isMenu ? "Menu" : "Plans"}</a>
+            <a href={isMenu ? "#menu" : "#plans"}>{inter.kind === "menu" ? (inter.navLabel ?? "Menu") : "Plans"}</a>
             <a href="#gallery">Gallery</a>
             <a href="#reviews">Reviews</a>
             <a href="#visit">Visit</a>

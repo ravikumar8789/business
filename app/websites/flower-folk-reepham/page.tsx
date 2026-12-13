@@ -78,6 +78,7 @@ const config: DemoConfig = {
   },
   interactive: {
     kind: "menu",
+    navLabel: "Bouquets",
     kicker: "Order",
     title: "Build your *gift*",
     lead: "Pick a bouquet, add a plant or a gift, write your card message, and we'll do the rest.",

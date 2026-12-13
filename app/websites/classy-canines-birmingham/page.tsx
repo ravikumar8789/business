@@ -78,6 +78,7 @@ const config: DemoConfig = {
   },
   interactive: {
     kind: "menu",
+    navLabel: "Prices",
     kicker: "Prices",
     title: "Choose your *groom*",
     lead: "Pick your dog's size and the services you'd like to see the total, then request a booking.",

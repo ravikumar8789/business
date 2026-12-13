@@ -19,7 +19,7 @@ const config: DemoConfig = {
     line: "#dcd8d0",
     accent: "#d7262e",
     accentInk: "#ffffff",
-    accent2: "#d7262e",
+    accent2: "#ff4a52",
     band: "#141414",
     bandInk: "#f2f0ec",
     display: "'Bebas Neue', Impact, sans-serif",

@@ -80,6 +80,7 @@ const config: DemoConfig = {
   },
   interactive: {
     kind: "menu",
+    navLabel: "Prices",
     kicker: "Prices",
     title: "Price list and *booking*",
     lead: "Tap Add on what you want to see the total and how long it takes, then book your slot.",
@@ -92,7 +93,6 @@ const config: DemoConfig = {
           { name: "Haircut", note: "Clippers and scissors, styled", price: 16 },
           { name: "Scissors cut", note: "Cut fully by hand", price: 17 },
           { name: "Skin fade", note: "About 30 min", price: 18 },
-          { name: "One grade all over", note: "Quick and neat, about 15 min", price: 13 },
         ],
       },
       {
@@ -106,9 +106,12 @@ const config: DemoConfig = {
       },
       {
         key: "kids",
-        label: "Kids",
+        label: "Kids & quick cuts",
         photo: { id: "1621605815971-fbc98d665033", alt: "Clippers, scissors and comb" },
-        items: [{ name: "Under 12 haircut", note: "Patient, friendly and quick", price: 12.5 }],
+        items: [
+          { name: "Under 12 haircut", note: "Patient, friendly and quick", price: 12.5 },
+          { name: "One grade all over", note: "Quick and neat, about 15 min", price: 13 },
+        ],
       },
     ],
     cta: "Book your slot",

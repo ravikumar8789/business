@@ -33,6 +33,8 @@ export type Menu = {
   lead: string;
   tabs: MenuTab[];
   cta: string;
+  /** Name for this section in the top menu. Defaults to Menu. */
+  navLabel?: string;
   /** Words for the empty tray, for service lists that aren't an "order". */
   emptyTitle?: string;
   emptyText?: string;
