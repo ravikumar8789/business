@@ -124,11 +124,11 @@ const config: DemoConfig = {
     kicker: "In the shop",
     title: "Work we're *proud of*",
     photos: [
-      { id: "1767681092416-bccf9410bda4", alt: "Cars being repaired in a workshop" },
+      { id: "1771340012319-0b4fca008b54", alt: "Mechanic working on an engine in the shop" },
       { id: "1771340012378-3c86cb649193", alt: "Mechanic checking an engine" },
       { id: "1486262715619-67b85e0b08d3", alt: "Close-up of an engine" },
-      { id: "1775590766345-c117265f0c1b", alt: "Wrench on a car engine" },
-      { id: "1498887960847-2a5e46312788", alt: "Car speedometer" },
+      { id: "1775590766345-c117265f0c1b", alt: "Socket wrench on a car engine" },
+      { id: "1619642751034-765dfdf7c58e", alt: "Hands with a wrench on an engine" },
     ],
   },
   reviews: {

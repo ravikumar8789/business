@@ -34,7 +34,7 @@ const config: DemoConfig = {
     lead: "Birthday cakes, decorated cookies and cupcakes made in small batches for families across Justin, Rhome, Argyle and Fort Worth.",
     photo: { id: "1606983340126-99ab4feaa64a", alt: "Chocolate birthday cake with frosting roses" },
     primary: "Start an order",
-    secondary: "See the treats",
+    secondary: "Pickup info",
     sticker: "100% recommend on Facebook",
   },
   facts: [
@@ -127,8 +127,8 @@ const config: DemoConfig = {
       { id: "1677840147140-252adb9ca347", alt: "Pink cake with strawberries" },
       { id: "1584982890941-b788ae5a54df", alt: "Cake topped with a strawberry" },
       { id: "1578985545062-69928b1d9587", alt: "Chocolate cake on a stand" },
-      { id: "1557308536-ee471ef2c390", alt: "Fondant cake" },
-      { id: "1595261072825-e41bf12ea0b4", alt: "Cupcake with white icing" },
+      { id: "1557308536-ee471ef2c390", alt: "Pink cake with flowers and berries" },
+      { id: "1595261072825-e41bf12ea0b4", alt: "Two-tier chocolate birthday cake" },
     ],
   },
   reviews: {

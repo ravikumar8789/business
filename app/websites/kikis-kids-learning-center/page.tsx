@@ -32,7 +32,7 @@ const config: DemoConfig = {
     kicker: "Child care & preschool · West Point, Iowa",
     title: "A happy place to *learn and grow*",
     lead: "Caring child care and preschool for children from 6 weeks to 10 years, on Hayes Lane between Donnellson and West Point.",
-    photo: { id: "1578349035260-9f3d4042f1f7", alt: "Children playing with toys on the floor" },
+    photo: { id: "1578349035260-9f3d4042f1f7", alt: "Toy cars on a play mat with children behind" },
     primary: "See programs",
     secondary: "Book a tour",
     sticker: "Ages 6 weeks to 10 years",
@@ -63,7 +63,7 @@ const config: DemoConfig = {
       {
         title: "Hands-on play",
         text: "Blocks, puzzles and pretend play that build little minds.",
-        photo: { id: "1484820540004-14229fe36ca4", alt: "Child stacking colorful blocks" },
+        photo: { id: "1484820540004-14229fe36ca4", alt: "Stack of picture blocks" },
       },
       {
         title: "Arts and crafts",

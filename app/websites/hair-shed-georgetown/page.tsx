@@ -54,7 +54,7 @@ const config: DemoConfig = {
       "Blowouts and styling for special days",
       "Friendly downtown shop on North Broadway",
     ],
-    photo: { id: "1634449571010-02389ed0f9b0", alt: "Stylist cutting a woman's hair" },
+    photo: { id: "1634449571010-02389ed0f9b0", alt: "Stylist washing a client's hair" },
   },
   features: {
     kicker: "What we do",
@@ -63,17 +63,17 @@ const config: DemoConfig = {
       {
         title: "Cuts and styles",
         text: "Classic or new, cut to suit your hair and how you wear it.",
-        photo: { id: "1707812343087-c9ff9e5abb43", alt: "Woman getting a haircut" },
+        photo: { id: "1774660810725-fb04e002003d", alt: "Stylist styling a client's hair" },
       },
       {
         title: "Color",
         text: "All-over color, highlights and gray blending with a natural finish.",
-        photo: { id: "1595475884562-073c30d45670", alt: "Brushes, scissors and a tint brush" },
+        photo: { id: "1707812343087-c9ff9e5abb43", alt: "Foil highlights being painted on" },
       },
       {
         title: "Men and kids",
         text: "Quick, tidy cuts for the guys and patient cuts for little ones.",
-        photo: { id: "1503951914875-452162b0f3f1", alt: "Man in a barber chair" },
+        photo: { id: "1503951914875-452162b0f3f1", alt: "Man getting a beard trim" },
       },
     ],
   },
@@ -87,7 +87,7 @@ const config: DemoConfig = {
       {
         key: "cuts",
         label: "Cuts",
-        photo: { id: "1634449571010-02389ed0f9b0", alt: "Woman getting a haircut" },
+        photo: { id: "1634449571010-02389ed0f9b0", alt: "Hair wash before a cut" },
         items: [
           { name: "Women's cut and style", note: "Wash, cut and blow-dry", price: 35 },
           { name: "Men's cut", note: "Clippers and scissors", price: 20 },
@@ -97,7 +97,7 @@ const config: DemoConfig = {
       {
         key: "color",
         label: "Color",
-        photo: { id: "1595475884562-073c30d45670", alt: "Hair coloring tools" },
+        photo: { id: "1707812343087-c9ff9e5abb43", alt: "Foil highlights" },
         items: [
           { name: "All-over color", note: "Root to ends, one shade", price: 70 },
           { name: "Partial highlights", note: "Brightens around the face", price: 75 },
@@ -127,7 +127,7 @@ const config: DemoConfig = {
       { id: "1580618672591-eb180b1a973f", alt: "Blow-dry with a round brush" },
       { id: "1774660810725-fb04e002003d", alt: "Stylist creating an updo" },
       { id: "1605497788044-5a32c7078486", alt: "Man getting a blow-dry" },
-      { id: "1560869713-7d0a29430803", alt: "Hair curler in hand" },
+      { id: "1560869713-7d0a29430803", alt: "Curling long brown hair" },
       { id: "1633681926022-84c23e8cb2d6", alt: "Salon with round mirrors and a brick wall" },
     ],
   },

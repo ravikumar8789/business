@@ -54,7 +54,7 @@ const config: DemoConfig = {
       "Burgers, sandwiches and daily specials",
       "Tamales by the dozen for the holidays",
     ],
-    photo: { id: "1734770205674-d117e4ba7926", alt: "Eggs, bacon and toast on a white plate" },
+    photo: { id: "1734770205674-d117e4ba7926", alt: "Eggs, bacon, hash browns and toast" },
   },
   features: {
     kicker: "Local favorites",
@@ -63,7 +63,7 @@ const config: DemoConfig = {
       {
         title: "Big breakfasts",
         text: "Eggs your way, crispy bacon, hash browns and hot coffee.",
-        photo: { id: "1529411081224-84ac0d0bf6ab", alt: "Sunny-side up eggs on a plate" },
+        photo: { id: "1529411081224-84ac0d0bf6ab", alt: "Breakfast plate with eggs and bacon" },
       },
       {
         title: "New Mexico plates",
@@ -121,11 +121,11 @@ const config: DemoConfig = {
     kicker: "From our kitchen",
     title: "Plates people *come back for*",
     photos: [
-      { id: "1538220856186-0be0e085984d", alt: "Pancakes with fruit" },
-      { id: "1710533788728-800be38530a8", alt: "Eggs and toast" },
+      { id: "1538220856186-0be0e085984d", alt: "French toast with coffee and juice" },
+      { id: "1710533788728-800be38530a8", alt: "Eggs, bacon, potatoes and toast" },
       { id: "1555992336-fb0d29498b13", alt: "Red booths in a diner" },
-      { id: "1570461226513-e08b58a52c53", alt: "Wrapped food on a wooden board" },
-      { id: "1517487881594-2787fef5ebf7", alt: "Cup of coffee" },
+      { id: "1570461226513-e08b58a52c53", alt: "Grilled quesadilla" },
+      { id: "1702460831732-b75fcd58659e", alt: "Open sign in a diner window" },
     ],
   },
   reviews: {
