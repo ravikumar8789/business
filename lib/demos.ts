@@ -55,6 +55,41 @@ export const demos: Demo[] = [
     summary: "Warm, pastel bakery site with bestsellers, a cake planner with rough prices and fresh-daily bakes.",
     custom: true,
   },
+  {
+    slug: "walnut-world-bakery-lucknow",
+    category: "bakery",
+    name: "Walnut World Bakery",
+    summary: "Warm walnut-and-cream bakery site with a cake order tray and cake message.",
+    custom: true,
+  },
+  {
+    slug: "armor-fitness-nagpur",
+    category: "gym",
+    name: "Armor Fitness",
+    summary: "Black-and-orange gym site with a goal planner, plans and a free trial.",
+    custom: true,
+  },
+  {
+    slug: "cafe-yolo-indore",
+    category: "cafe",
+    name: "Cafe Yolo",
+    summary: "Bold late-night veg cafe site with a tap-to-order menu and live open badge.",
+    custom: true,
+  },
+  {
+    slug: "cuku-cafe-ranchi",
+    category: "cafe",
+    name: "Cuku Cafe",
+    summary: "Calm sage-and-terracotta coffee shop site with a coffee and bakes menu.",
+    custom: true,
+  },
+  {
+    slug: "cafe-amado-bhopal",
+    category: "cafe",
+    name: "Cafe Amado",
+    summary: "Sunlit peach brunch cafe site with a plan-your-table menu.",
+    custom: true,
+  },
 ];
 
 export function findDemo(slug: string) {
