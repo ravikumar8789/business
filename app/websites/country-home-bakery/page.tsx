@@ -152,10 +152,10 @@ const config: DemoConfig = {
   },
   visit: {
     title: "Come in for *something fresh*",
-    hours: "8 AM to 5 PM, Tuesday to Saturday (sample hours)",
+    hours: "8 AM to 5 PM, Monday to Saturday (sample hours)",
     open: 480,
     close: 1020,
-    closedDay: [0, 1],
+    closedDay: 0,
     address: "1084 Main Street, Sussex Corner, NB",
     note: "Holiday hours are posted here. The opening hours shown are sample times for this demo.",
     buttons: ["Holiday order", "Email us", "Directions"],

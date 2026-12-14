@@ -41,7 +41,7 @@ const config: DemoConfig = {
     { big: "100%", small: "recommend, from 31 Facebook reviews" },
     { big: "All sizes", small: "tiny pups to gentle giants" },
     { big: "Main St", small: "in the heart of Shediac" },
-    { big: "Photos", small: "of every fresh groom" },
+    { big: "$$", small: "friendly local prices" },
   ],
   strip: ["Full grooms", "Bath and brush", "Nail trims", "Puppy intro", "Teeth brushing", "De-shedding"],
   about: {
@@ -51,7 +51,7 @@ const config: DemoConfig = {
     points: [
       "Dogs of every size welcome",
       "Calm, unhurried grooming",
-      "A photo of your pup after every groom",
+      "Fresh-groom photos shared on our page",
       "Book online and get a reminder before your visit",
     ],
     photo: { id: "1719464454959-9cf304ef4774", alt: "White poodle being trimmed on a grooming table" },
