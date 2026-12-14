@@ -160,6 +160,41 @@ export const demos: Demo[] = [
     summary: "Retro red-and-turquoise diner site for Fort Sumner, New Mexico with a takeout menu.",
     custom: true,
   },
+  {
+    slug: "albert-county-barber-shop",
+    category: "barber",
+    name: "The Albert County Barber Shop",
+    summary: "Old-fashioned barber shop site for Hillsborough, New Brunswick with a price list and walk-in times.",
+    custom: true,
+  },
+  {
+    slug: "ss-auto-repair-pei",
+    category: "auto repair",
+    name: "S&S Auto Repair",
+    summary: "Straight-talking garage site for Charlottetown, PEI with a service estimate and booking.",
+    custom: true,
+  },
+  {
+    slug: "country-home-bakery",
+    category: "bakery",
+    name: "The Country Home Bakery",
+    summary: "European-style bakery site for Sussex Corner, New Brunswick with the holiday order form online.",
+    custom: true,
+  },
+  {
+    slug: "soggy-paws-shediac",
+    category: "dog groomer",
+    name: "Soggy Paws Pet Grooming",
+    summary: "Playful grooming site for Shediac, New Brunswick with prices by dog size and booking.",
+    custom: true,
+  },
+  {
+    slug: "studio-yarmouth-coffee",
+    category: "cafe",
+    name: "Studio Yarmouth Coffee Shop",
+    summary: "Warm coffee shop site for Yarmouth, Nova Scotia with the menu, hours and a pickup order.",
+    custom: true,
+  },
 ];
 
 export function findDemo(slug: string) {

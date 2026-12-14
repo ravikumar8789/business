@@ -1,4 +1,4 @@
-export type Currency = "INR" | "GBP" | "USD";
+export type Currency = "INR" | "GBP" | "USD" | "CAD";
 
 export type Photo = { id: string; alt: string };
 

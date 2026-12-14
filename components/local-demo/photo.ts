@@ -8,9 +8,9 @@ export const rupees = (n: number) => `₹${n.toLocaleString("en-IN")}`;
 
 const decimals = (n: number) => ({ minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
 
-export const money = (n: number, currency: "INR" | "GBP" | "USD" = "INR") =>
+export const money = (n: number, currency: "INR" | "GBP" | "USD" | "CAD" = "INR") =>
   currency === "GBP"
     ? `£${n.toLocaleString("en-GB", decimals(n))}`
-    : currency === "USD"
+    : currency === "USD" || currency === "CAD"
       ? `$${n.toLocaleString("en-US", decimals(n))}`
       : rupees(n);
