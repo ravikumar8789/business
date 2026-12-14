@@ -151,7 +151,7 @@ const config: DemoConfig = {
     note: "By appointment. The opening hours shown are sample times for this demo.",
     buttons: ["Book a groom", "Email us", "Directions"],
   },
-  bar: ["Prices", "Book", "Visit"],
+  bar: ["Book", "Prices", "Visit"],
 };
 
 export default function Page() {

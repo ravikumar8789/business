@@ -150,7 +150,7 @@ const config: DemoConfig = {
     note: "Book ahead for tire changeovers. The opening hours shown are sample times for this demo.",
     buttons: ["Book a time", "Email us", "Directions"],
   },
-  bar: ["Estimate", "Book", "Visit"],
+  bar: ["Book", "Estimate", "Visit"],
 };
 
 export default function Page() {

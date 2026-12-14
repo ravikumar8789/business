@@ -160,7 +160,7 @@ const config: DemoConfig = {
     note: "Holiday hours are posted here. The opening hours shown are sample times for this demo.",
     buttons: ["Holiday order", "Email us", "Directions"],
   },
-  bar: ["Order", "Hours", "Visit"],
+  bar: ["Hours", "Order", "Visit"],
 };
 
 export default function Page() {

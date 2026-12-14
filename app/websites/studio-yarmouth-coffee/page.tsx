@@ -153,7 +153,7 @@ const config: DemoConfig = {
     note: "Takeout, dine-in and outdoor seating.",
     buttons: ["Order ahead", "Email us", "Directions"],
   },
-  bar: ["Menu", "Order", "Visit"],
+  bar: ["Hours", "Menu", "Visit"],
 };
 
 export default function Page() {

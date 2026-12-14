@@ -148,7 +148,7 @@ const config: DemoConfig = {
     note: "Walk-ins welcome. The opening hours shown are sample times for this demo.",
     buttons: ["Walk-in times", "Email us", "Directions"],
   },
-  bar: ["Prices", "Hours", "Visit"],
+  bar: ["Hours", "Prices", "Visit"],
 };
 
 export default function Page() {
