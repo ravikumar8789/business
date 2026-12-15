@@ -19,7 +19,7 @@ const config: DemoConfig = {
     line: "#f1dcd5",
     accent: "#d9446c",
     accentInk: "#ffffff",
-    accent2: "#5a2a1c",
+    accent2: "#ffc2d1",
     band: "#2b1712",
     bandInk: "#fff1ec",
     display: "'Fredoka', system-ui, sans-serif",
