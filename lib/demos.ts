@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export type Category = "gym" | "cafe" | "bakery" | "barber" | "florist" | "dog groomer" | "boxing gym" | "salon" | "auto repair" | "child care" | "diner";
+export type Category = "gym" | "cafe" | "bakery" | "barber" | "florist" | "dog groomer" | "boxing gym" | "salon" | "auto repair" | "child care" | "diner" | "pastry shop" | "dessert shop" | "gelato" | "coffee bar";
 
 export type Demo = {
   slug: string;
@@ -193,6 +193,41 @@ export const demos: Demo[] = [
     category: "cafe",
     name: "Studio Yarmouth Coffee Shop",
     summary: "Warm coffee shop site for Yarmouth, Nova Scotia with the menu, hours and a pickup order.",
+    custom: true,
+  },
+  {
+    slug: "latelier-whakatane",
+    category: "pastry shop",
+    name: "L'Atelier Whakatāne",
+    summary: "French pastry site for Whakatāne, New Zealand with croissants, coffee and pre-order boxes.",
+    custom: true,
+  },
+  {
+    slug: "drip-desserts-whakatane",
+    category: "dessert shop",
+    name: "Drip Desserts",
+    summary: "Playful dessert shop site for Whakatāne, New Zealand with weekly drops, hours and orders.",
+    custom: true,
+  },
+  {
+    slug: "munchies-gelato-ohope",
+    category: "gelato",
+    name: "Munchies Gelato",
+    summary: "Bright gelato trailer site for Ōhope, New Zealand with flavours, sunny-day hours and event bookings.",
+    custom: true,
+  },
+  {
+    slug: "quay-cafe-ohope",
+    category: "cafe",
+    name: "The Quay Cafe",
+    summary: "Seaside cafe site for Ōhope, New Zealand with the all-day menu, hours and pickup orders.",
+    custom: true,
+  },
+  {
+    slug: "volk-and-co-whakatane",
+    category: "coffee bar",
+    name: "Volk & Co Coffee Brew Bar",
+    summary: "Clean brew bar site for Whakatāne, New Zealand with espresso, filter and cold brew to order ahead.",
     custom: true,
   },
 ];
