@@ -26,17 +26,17 @@ const config: DemoConfig = {
     "fontsHref": "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap",
     "loud": true
   },
-  "heroStyle": "full",
+  "heroStyle": "split",
   "hero": {
     "kicker": "Dance academy · VIP Road, Guwahati",
     "title": "Learn to *move*. Love to perform.",
-    "lead": "Bollywood, hip hop, Western, fusion and Kathak for every age and level, taught by Dilip Sir and the team since 2007. Your first class is on us.",
+    "lead": "Bollywood, hip hop, Western, fusion and Kathak for every age and level, taught by Dilip Sir and the team since 2007.",
     "photo": {
       "id": "1524594152303-9fd13543fe6e",
       "alt": "Dancers practising in front of a mirror"
     },
     "primary": "Pick your style",
-    "secondary": "Book a free trial",
+    "secondary": "Book a trial class",
     "sticker": "Since 2007"
   },
   "facts": [
@@ -78,8 +78,8 @@ const config: DemoConfig = {
       "Wedding and event choreography"
     ],
     "photo": {
-      "id": "1604954055722-7f80571fbfc3",
-      "alt": "Group of dancers in matching t-shirts"
+      "id": "1619107372089-9b05ed524774",
+      "alt": "Dancers moving across a wooden studio floor"
     }
   },
   "features": {
@@ -183,7 +183,7 @@ const config: DemoConfig = {
         "suggest": "Quarterly batch"
       }
     ],
-    "cta": "Book a free trial class",
+    "cta": "Book a trial class",
     "plans": [
       {
         "name": "Monthly",
@@ -225,7 +225,7 @@ const config: DemoConfig = {
     "photos": [
       {
         "id": "1504609813442-a8924e83f76e",
-        "alt": "Group of people dancing"
+        "alt": "Crowd dancing in a square at night"
       },
       {
         "id": "1550026593-cb89847b168d",
@@ -241,7 +241,7 @@ const config: DemoConfig = {
       },
       {
         "id": "1524330685423-3e1966445abe",
-        "alt": "Dancer with arm raised"
+        "alt": "Dancer in a beam of light"
       }
     ]
   },
@@ -279,7 +279,7 @@ const config: DemoConfig = {
   "bar": [
     "Call",
     "Batches",
-    "Free trial"
+    "Trial class"
   ]
 };
 

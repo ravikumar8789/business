@@ -235,8 +235,8 @@ const config: DemoConfig = {
         "alt": "Fried food on a checked plate"
       },
       {
-        "id": "1517487881594-2787fef5ebf7",
-        "alt": "Coffee cup"
+        "id": "1634539453238-564a0273266a",
+        "alt": "Burger and fries to take away"
       },
       {
         "id": "1576777647209-e8733d7b851d",

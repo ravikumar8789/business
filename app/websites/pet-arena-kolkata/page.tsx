@@ -78,7 +78,7 @@ const config: DemoConfig = {
     ],
     "photo": {
       "id": "1529472119196-cb724127a98e",
-      "alt": "A row of puppies"
+      "alt": "Dogs of many breeds by a pink wall"
     }
   },
   "features": {
@@ -222,11 +222,11 @@ const config: DemoConfig = {
     "photos": [
       {
         "id": "1494947665470-20322015e3a8",
-        "alt": "Four dogs in a park"
+        "alt": "Dogs on leads in a park"
       },
       {
         "id": "1592194996308-7b43878e84a6",
-        "alt": "Long-haired white and brown cat"
+        "alt": "Kitten reaching up a paw"
       },
       {
         "id": "1625316708582-7c38734be31d",

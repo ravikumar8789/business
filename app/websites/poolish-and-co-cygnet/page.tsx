@@ -17,9 +17,9 @@ const config: DemoConfig = {
     "ink": "#1e2a4a",
     "muted": "#5f6475",
     "line": "#e6dccb",
-    "accent": "#1e2a4a",
-    "accentInk": "#f6f1e7",
-    "accent2": "#c08a3e",
+    "accent": "#b4712f",
+    "accentInk": "#ffffff",
+    "accent2": "#1e2a4a",
     "band": "#1e2a4a",
     "bandInk": "#f6f1e7",
     "display": "'Cormorant Garamond', Georgia, serif",
@@ -106,8 +106,8 @@ const config: DemoConfig = {
         "title": "Savoury treats",
         "text": "Something hearty to go with your coffee.",
         "photo": {
-          "id": "1486427944299-d1955d23e34d",
-          "alt": "Assorted pastries"
+          "id": "1517433670267-08bbd4be890f",
+          "alt": "Bakery counter with bread and rolls"
         }
       }
     ]
@@ -123,8 +123,8 @@ const config: DemoConfig = {
         "key": "bread",
         "label": "Sourdough",
         "photo": {
-          "id": "1767065888005-cdbfcb4619c3",
-          "alt": "Crusty sourdough loaf"
+          "id": "1590301157172-7ba48dd1c2b2",
+          "alt": "Sourdough loaf cut in half"
         },
         "items": [
           {
@@ -183,8 +183,8 @@ const config: DemoConfig = {
         "key": "savoury",
         "label": "Savoury",
         "photo": {
-          "id": "1486427944299-d1955d23e34d",
-          "alt": "Pastries in a cabinet"
+          "id": "1517433670267-08bbd4be890f",
+          "alt": "Bakery counter with rolls"
         },
         "items": [
           {
@@ -222,19 +222,19 @@ const config: DemoConfig = {
       },
       {
         "id": "1509440159596-0249088772ff",
-        "alt": "Fresh bread loaves"
+        "alt": "Seeded and rye loaves with wheat"
       },
       {
         "id": "1613396874083-2d5fbe59ae79",
+        "alt": "Hands holding a loaf on a board"
+      },
+      {
+        "id": "1597604391235-a7429b4b350c",
         "alt": "Bread on a chopping board"
       },
       {
-        "id": "1517433670267-08bbd4be890f",
-        "alt": "Bakery counter"
-      },
-      {
-        "id": "1590301157172-7ba48dd1c2b2",
-        "alt": "Loaf on a wooden table"
+        "id": "1620921592619-652411a0d01a",
+        "alt": "Bread on a round wooden tray"
       }
     ]
   },

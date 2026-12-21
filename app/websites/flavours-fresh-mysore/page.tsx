@@ -17,7 +17,7 @@ const config: DemoConfig = {
     "line": "#f3e3d8",
     "accent": "#e85d75",
     "accentInk": "#ffffff",
-    "accent2": "#8a5a3c",
+    "accent2": "#f5c16c",
     "band": "#4a2c21",
     "bandInk": "#fff8f2",
     "display": "'Yeseva One', Georgia, serif",
@@ -177,6 +177,26 @@ const config: DemoConfig = {
             "price": 60
           },
           {
+            "name": "Cookie box",
+            "note": "6 cookies",
+            "price": 150
+          },
+          {
+            "name": "Blondie",
+            "note": "White chocolate",
+            "price": 90
+          }
+        ]
+      },
+      {
+        "key": "more",
+        "label": "Brownies & sundaes",
+        "photo": {
+          "id": "1578985545062-69928b1d9587",
+          "alt": "Chocolate cake on a stand"
+        },
+        "items": [
+          {
             "name": "Brownie",
             "note": "Walnut or plain",
             "price": 90
@@ -185,17 +205,7 @@ const config: DemoConfig = {
             "name": "Cheesecake slice",
             "note": "Baked",
             "price": 160
-          }
-        ]
-      },
-      {
-        "key": "sundaes",
-        "label": "Sundaes",
-        "photo": {
-          "id": "1621792955231-2db8c24e81bc",
-          "alt": "Ice cream in hand"
-        },
-        "items": [
+          },
           {
             "name": "Chocolate sundae",
             "note": "Brownie base",
@@ -204,11 +214,6 @@ const config: DemoConfig = {
           {
             "name": "Fruit sundae",
             "note": "Seasonal fruit",
-            "price": 170
-          },
-          {
-            "name": "Butterscotch sundae",
-            "note": "Praline crunch",
             "price": 170
           }
         ]

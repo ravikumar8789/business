@@ -228,7 +228,7 @@ const config: DemoConfig = {
       },
       {
         "id": "1511969193364-49214445cf91",
-        "alt": "Bread with cucumber and tomatoes"
+        "alt": "Simit sandwiches with cucumber and tomato"
       },
       {
         "id": "1788775021079-8d16d37a10a0",
@@ -240,7 +240,7 @@ const config: DemoConfig = {
       },
       {
         "id": "1544787219-7f47ccb76574",
-        "alt": "Coffee with sweet treats"
+        "alt": "Cup of tea with cookies"
       }
     ]
   },

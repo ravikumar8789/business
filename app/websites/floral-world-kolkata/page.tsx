@@ -76,8 +76,8 @@ const config: DemoConfig = {
       "Garlands for pujas and weddings"
     ],
     "photo": {
-      "id": "1639696194673-67b86204b885",
-      "alt": "A flower shop full of fresh flowers"
+      "id": "1565695951564-007d8f297e48",
+      "alt": "Bouquets of mixed flowers"
     }
   },
   "features": {

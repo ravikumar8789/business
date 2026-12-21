@@ -31,8 +31,8 @@ const config: DemoConfig = {
     "title": "Suits cut by hand *since 1910*",
     "lead": "Three generations of bespoke tailoring in the heart of Kolkata. Two-piece and three-piece suits, sherwanis, kurtas and shirts, made to your measure.",
     "photo": {
-      "id": "1788026661669-18946e6260d4",
-      "alt": "Tailor shop with hanging suits, fabric rolls and a workbench"
+      "id": "1617137968427-85924c800a22",
+      "alt": "Man in a tailored blue suit"
     },
     "primary": "See stitching prices",
     "secondary": "Book a fitting",
@@ -78,7 +78,7 @@ const config: DemoConfig = {
     ],
     "photo": {
       "id": "1633655442356-ab2dbc69c772",
-      "alt": "Tailor working on a piece of cloth"
+      "alt": "Choosing suit fabric swatches and buttons"
     }
   },
   "features": {
@@ -221,8 +221,8 @@ const config: DemoConfig = {
     "title": "Cloth, chalk and *patience*",
     "photos": [
       {
-        "id": "1617137968427-85924c800a22",
-        "alt": "Man in a blue suit on the street"
+        "id": "1788026661669-18946e6260d4",
+        "alt": "Tailor shop with suits and fabric rolls"
       },
       {
         "id": "1497997092403-f091fcf5b6c4",
@@ -237,8 +237,8 @@ const config: DemoConfig = {
         "alt": "Close-up of a sewing needle"
       },
       {
-        "id": "1788026661669-18946e6260d4",
-        "alt": "Suits and fabric in a tailor shop"
+        "id": "1594938298603-c8148c4dae35",
+        "alt": "Checked three-piece suit"
       }
     ]
   },

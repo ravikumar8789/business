@@ -94,10 +94,10 @@ const config: DemoConfig = {
       },
       {
         "title": "Know the road",
-        "text": "Signs, signals and rules explained in plain words.",
+        "text": "Signs, signals and rules explained in plain words, beside you.",
         "photo": {
-          "id": "1781802409396-3ac162f64eb8",
-          "alt": "Pedestrian crossing sign"
+          "id": "1773063449875-332dff62b6e3",
+          "alt": "Instructor and learner in a car"
         }
       },
       {
@@ -254,8 +254,8 @@ const config: DemoConfig = {
         "alt": "Driver's hands on the wheel"
       },
       {
-        "id": "1773063449875-332dff62b6e3",
-        "alt": "Learner and instructor in a car"
+        "id": "1562877961-efcec8439f9d",
+        "alt": "Driver with a white watch at the wheel"
       },
       {
         "id": "1611448746128-7c39e03b71e4",
