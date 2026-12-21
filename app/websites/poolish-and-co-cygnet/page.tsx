@@ -19,7 +19,7 @@ const config: DemoConfig = {
     "line": "#e6dccb",
     "accent": "#b4712f",
     "accentInk": "#ffffff",
-    "accent2": "#1e2a4a",
+    "accent2": "#e9b872",
     "band": "#1e2a4a",
     "bandInk": "#f6f1e7",
     "display": "'Cormorant Garamond', Georgia, serif",
