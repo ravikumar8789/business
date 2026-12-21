@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export type Category = "gym" | "cafe" | "bakery" | "barber" | "florist" | "dog groomer" | "boxing gym" | "salon" | "auto repair" | "child care" | "diner" | "pastry shop" | "dessert shop" | "gelato" | "coffee bar";
+export type Category = "gym" | "cafe" | "bakery" | "barber" | "florist" | "dog groomer" | "boxing gym" | "salon" | "auto repair" | "child care" | "diner" | "pastry shop" | "dessert shop" | "gelato" | "coffee bar" | "tailor" | "pet shop" | "driving school" | "dance school" | "cake shop";
 
 export type Demo = {
   slug: string;
@@ -228,6 +228,69 @@ export const demos: Demo[] = [
     category: "coffee bar",
     name: "Volk & Co Coffee Brew Bar",
     summary: "Clean brew bar site for Whakatāne, New Zealand with espresso, filter and cold brew to order ahead.",
+    custom: true,
+  },
+  {
+    slug: "barkat-ali-brothers-kolkata",
+    category: "tailor",
+    name: "Barkat Ali And Brothers",
+    summary: "Classic navy-and-brass site for a Kolkata bespoke tailor since 1910, with a stitching price guide and fitting booking.",
+    custom: true,
+  },
+  {
+    slug: "floral-world-kolkata",
+    category: "florist",
+    name: "Floral World",
+    summary: "Blush-pink Bhowanipore florist site with real bouquets, flower-and-cake combos and same-day delivery orders.",
+    custom: true,
+  },
+  {
+    slug: "pet-arena-kolkata",
+    category: "pet shop",
+    name: "Pet Arena",
+    summary: "Friendly Paikpara pet shop site with food, grooming and toys to order on WhatsApp, plus new-pet guidance.",
+    custom: true,
+  },
+  {
+    slug: "shree-anand-driving-school-coimbatore",
+    category: "driving school",
+    name: "Shree Anand Driving School",
+    summary: "Bold Coimbatore driving school site with a learner-level picker, course plans and licence help.",
+    custom: true,
+  },
+  {
+    slug: "dilip-dance-academy-guwahati",
+    category: "dance school",
+    name: "Dilip Dance Academy",
+    summary: "Purple-and-pink Guwahati dance academy site with style picker, batches, fees and a free trial class.",
+    custom: true,
+  },
+  {
+    slug: "flavours-fresh-mysore",
+    category: "cake shop",
+    name: "Flavours Fresh",
+    summary: "Sweet Mysore cake shop site with cakes, cupcakes and cake pops to order with a message on the cake.",
+    custom: true,
+  },
+  {
+    slug: "poolish-and-co-cygnet",
+    category: "bakery",
+    name: "Poolish & Co.",
+    summary: "Navy-and-wheat sourdough bakery site for Cygnet, Tasmania with pre-orders for loaves and pastries.",
+    custom: true,
+  },
+  {
+    slug: "cinnamon-and-cherry-franklin",
+    category: "cafe",
+    name: "Cinnamon and Cherry",
+    summary: "Warm Turkish-inspired cafe site for Franklin, Tasmania with bakery and brunch menus and Turkish drinks.",
+    custom: true,
+  },
+  {
+    slug: "dover-top-shop",
+    category: "cafe",
+    name: "Dover Top Shop",
+    summary: "Sea-blue cafe and takeaway site for Dover, Tasmania with breakfast, seafood and burgers to order ahead.",
     custom: true,
   },
 ];
